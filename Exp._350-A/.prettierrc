@@ -1,0 +1,17 @@
+{
+  "plugins": [
+    "/home/jacobodelrio/.npm-global/lib/node_modules/prettier-plugin-latex/dist/prettier-plugin-latex.js"
+  ],
+  "printWidth": 80,
+  "proseWrap": "always",
+  "tabWidth": 2,
+  "useTabs": false,
+  "overrides": [
+      {
+        "files": "*.sty",
+        "options": {
+          "parser": "latex-parser"
+        }
+      }
+    ]
+}

@@ -1,0 +1,1107 @@
+\documentclass[../main.tex]{subfiles}%
+\ifSubfilesClassLoaded{\addbibresource{../bibliography.bib}}{}
+
+\begin{document}
+  \subsection{Metodologia storiografica}
+
+  % Consultare Storia della logica §§ 3-5 per gli argomenti che si
+  % toccheranno a lezione, ma quello che serve davvero è quello che si
+  % fa a lezione. Consultare anche Storie fondazionali. Libro di fonti
+  % della logica, tradotti dal tedesco, Von [?].  From Frege to Goedl.
+
+  Esistono diversi modi in cui fare storia della logica, dall'esegesi della
+  sillogistica aristotelica a quella della logica medievale o moderna, essi --
+  così come l'analisi di opere contemporanee -- richiedono un lavoro, oltre che
+  teoretico, filologico, persino in lavori relativamente recenti come i \textit{Saggi
+  fondamentali} o l'\textit{Ideografia} di Frege, e da lì alle opere di Gödel.
+  Quello che proveremo a fare qua, invece, è concentrarci su certi aspetti che
+  si danno all'inizio degli anni Venti del Novecento la nascita di certe idee
+  fondamentali di ciò che susseguentemente sarebbe la \emph{logica del primo
+  ordine} (detta anche logica dei predicati, logica elementare, calcolo
+  ristretto, ecc.). Si vedrà, cioè, la sua nascita come sistema vero e proprio, oggetto
+  di studio delimitato e distinto dagli altri. Frege, ad esempio, aveva un
+  sistema che andava ben oltre la cerchia di ciò che oggi è la logica del primo
+  ordine -- quanto meno di \bsq{secondo ordine} -- e lo stesso si trova in altri autori
+  rinomati. È solo negli anni Venti che emerge la problematica di dare a questa
+  logica delle caratteristiche distintive a livello metateorico che fanno di
+  essa un sistema che può essere isolato dal più corposo ambito della logica
+  matematica, fino a diventare poi lo standard che si ritrova nei manuali odierni.
+  Vedremo, quindi, alcuni dei \textit{primi risultati risultati metateorici
+  importanti della logica del primo ordine}, e prima ancora, come vengono impostate
+  certe problematiche che portano eventualmente a quei risultati (studiando, ad esempio,
+  alcuni risultati di Skolem e, naturalmente, di Hilbert e altri personaggi \bsq{minori}).
+
+  Vedremo il nascere di due \bsq{direzioni}: l'una riguarda il \emph{problema
+  della decisione} (chiamato originariamente \textit{entscheidlugsproblem}) ---
+  problema di cui si tratta tutt'oggi (ad esempio in ambito computazionale), anche
+  se per i tratti fondamentali il lavoro può considerarsi concluso ---; l'altra
+  è quella che oggi si chiama \emph{teoria dei modelli}, che ha come oggetto l'interazione
+  tra linguaggi formali e sistemi formali al momento dell'assiomatizzazione, ovvero
+  -- nel primo ordine -- quantificando elementi del dominio (e sottoinsiemi del
+  dominio, nel secondo ordine) e tracciando strutture di interpretazione, ed è quella
+  naturalmente più vicina ai risultati metateorici che ci interessano. Se si
+  pensa alla semantica dei linguaggi predicativi, non è altro che gli elementi della
+  teoria dei modelli già prima che nascesse come ambito proprio della logica matematica
+  all'inizio degli anni Cinquanta ad opera, com'è noto, di Tarski. Essa è, fra l'altro,
+  la disciplina più fiorente della logica matematica, in particolare nello studio
+  geometrico di problemi della teoria dei numeri; si potrebbe dire che sta
+  andando nella direzione del \bsq{sogno leibniziano} di fare della logica uno strumento
+  produttivo (e Godel non n'è certo estraneo). L'impresa tarskiana è appunto
+  preceduta dai risultati di base della teoria dei modelli, in particolare il \emph{teorema
+  di Löwenheim-Skolem} e il \emph{teorema di compattezza}. Si vedrà, alla fine,
+  la costruzione del \emph{modello di Herbrand}, spesso associata alla \emph{teoria
+  di Herbrand} e al lavoro di Skolem. Essa è stata persino usata da Gödel, nella sua
+  tesi di dottorato del 1929, per dimostrare il \emph{teorema di completezza}.
+
+  Perché dunque, non si tratta di un lavoro di logica avanzato, ma si parla appunto
+  di storia della logica? Nonostante l'attenzione a problemi teoretici, essi verranno
+  trattati in chiave genetica, e si ometterà il lavoro di ricostruzione delle
+  fonti. Si vedranno le idee nei loro stati ancora \bsq{grezzi}, cioè prima che passassero
+  attraverso i raffinamenti e le chiarificazioni proprie di una disciplina matematica
+  vera e propria. Skolem è colui che ha saputo creare, con la sua profonda esperienza
+  da matematico e con grande originalità di pensiero, gli elementi fondamentali
+  della logica del Novecento, oltre ad aver dato contributi alle prime assiomatizzazioni
+  della teoria degli insiemi e all'aritmetica ricorsiva primitiva. Come si è
+  accennato, ha anche apportato al \emph{problema della decisione}. Tutte queste idee
+  sono l'origine di interi campi della logica matematica, e qui se ne daranno le
+  linee generali.
+
+  \subsection{Sintassi e semantica del primo ordine}
+
+  \subsubsection{Il linguaggio predicativo}
+
+  Sia il \emph{linguaggio formale predicativo\footnotemark} denotato dal simbolo $\mathsf{Q}
+  ^{+}$:
+  \begin{definition}[Vocabolario di $\mathsf{Q}^{+}$: $\mathsf{Vb_{Q^+}}$]
+    \leavevmode
+    \begin{enumerate}
+      \item $\mathsf{Oeq\{{\otimes}\}}~::=~ \lnot; \land ; \lor; \to ; \leftrightarrow
+        ; \fall, \exists$.
+
+      \item $\mathsf{Au}~::=~ (;)$.
+
+      \item $\mathsf{Pd}\{R : P, Q, S\} ~::=~ R^{\triangleright(0)}_{0}; R^{\triangleright(1)}
+        _{1}; \dots R^{\triangleright(n)}_{n}; \dots; (n \in \omega)$.
+
+      \item $\mathsf{Fz}\{F : G, H, L\} ~::=~ f^{\triangleright(0)}_{0}; f^{\triangleright(1)}
+        _{1}; \dots f^{\triangleright(n)}_{n}; \dots; (n \in \omega)$.
+
+      \item $\mathsf{ArgV}\{x : y, w, z\} ~::=~ v_{0}, v_{1}; \dots ; v_{n}\dots ;
+        (n \in \omega)$.
+
+      \item $\mathsf{ArgC}\{c : d, e\} ~::=~ e_{0}; e_{1}; \dots; e_{n}; \dots; (
+        n \in \omega)$.
+
+      \item $\mathsf{Vb}~::=~ \otimes ~|~ R ~|~ F ~|~ x ~ |~ c ~|~ \mathsf{Au}$\autocite[definizione
+        273, \ppno~255-256]{marlettiArgomentiDiLogica2016}.
+    \end{enumerate}
+  \end{definition}
+  %
+  \footnotetext{Questo paragrafo è stato ripreso dagli appunti del corso di
+  Logica dell'A.A. 2024-2025, con opportune correzioni grammaticali e di errate. Cfr.
+  i documenti di AI-$335$, § 6.}
+  %
+  Innanzitutto si ha un insieme di costanti logiche, che sono i connettivi, e
+  due nuove costanti logiche che sono i due quantificatori: $\fall, \exists$.
+  Poi si hanno i simboli ausiliari, le parentesi - e qua svolgono un ruolo diverso
+  e più importante di quello visto fin'ora - e in più non si hanno delle variabili
+  proposizionali (come nel caso enunciativo), ma si ottengono le formule
+  atomiche a partire da \emph{simboli di predicato} e da \emph{termini}. Inoltre,
+  le \emph{variabili logiche} sono designate accanto a un simbolo di \emph{arietà}
+  che sta per il numero di posti che occupa un dato argomento: $\triangleright( n
+  ) \geqslant 1$.
+
+  Di risalto sono i simboli di funzione $\mathsf{Fz_{Q^+}}$. Detti anche \emph{funtori}
+  rappresentano delle operazioni, modi possibili di associare oggetti ad altri
+  oggetti, o n-uple di oggetti ad oggetti. Un'operazione con cui si ha
+  familiarità a livello intuitivo è l'addizione o moltiplicazione di numeri
+  naturali: la prima (ossia la successione) è un'operazione unaria, cioè che
+  prende un numero come argomento, e ne restituisce un valore. La
+  moltiplicazione invece prende una coppia ordinata e ne restituisce il loro
+  prodotto. Qui si ha appunto la nozione generale di operazione o di funzione:
+  la n-esima lettera funzionale a n argomenti, ovvero che prende come input una n-upla
+  di oggetti, e dà come valore un oggetto che dipende univocamente dalla n-upla
+  che è stata pressa come argomento. Fra poco si vedrà come queste funzioni vengono
+  utilizzate per costruire quelli che si chiamano termini.
+
+  Poi si hanno - argomento fondamentale - le variabili $\mathsf{ArgV_{Q^+}}$. Le
+  variabili che caratterizzano il linguaggio del primo ordine sono \emph{variabili
+  individuali}, cioè che assumono come valore oggetti: non insiemi o classi di oggetti,
+  ma individui. Infine, si ha anche l'insieme numerabile delle \emph{costanti
+  individuali} $\mathsf{ArgC_{Q^+}}$. Questi sono elementi sintattici che
+  funzionano come nomi propri, a differenza della variabili che assumono valori.
+
+  Si osservi che non si hanno né costanti predicative, né costanti funzionali, cioè
+  si hanno delle lettere predicative e funzionali che devono essere interpretate,
+  e l'interpretazione dev'essere fissata, cioè, non si hanno delle costanti nel
+  senso di simboli di predicato la cui interpretazione è data una volta per
+  tutte, mentre le costanti logiche, i connettivi con cui si è familiari, e in più
+  i quantificatori, sono quelli che nel linguaggio hanno un'interpretazione
+  fissa; si chiamano costanti logiche per questo.
+
+  In realtà si possono avere linguaggi predicativi più semplici di questo, cioè
+  si possono omettere le lettere funzionali e le costanti individuali. Quello che
+  non si può generalmente omettere sono le lettere predicative, le costanti
+  logiche - naturalmente - e le variabili individuali (che in certe sintassi particolari
+  si possono anche omettere). Si può dunque prendere per assodato che, al
+  livello che ci concerne, qualsiasi linguaggio predicativo contiene lettere predicative
+  e variabili individuali, oltre alle costanti logiche.
+
+  \subsubsection{La semantica predicativa}
+
+  La semantica che si vuole attribuire a questo linguaggio è essenzialmente insiemistica.
+  Come si sa, la semantica non riguarda le costanti logiche, o meglio, incorpora nelle
+  sue regole l'interpretazione fissa delle costanti logiche. Il compito della
+  semantica è piuttosto quello di fornire l'interpretazione delle variabili. Ora,
+  sulla scorta del lavoro di Tarski, la semantica che qua si dà ha una nozione precisa
+  di interpretazione, e questa semantica (detta tarskiana) viene data
+  essenzialmente utilizzando delle nozioni che appartengono alla teoria
+  elementare degli insiemi.
+
+  In primo luogo si deve definire una nozione di \emph{struttura di
+  interpretazione} per un linguaggio predicativo. Una strutta ammissibile si
+  definisce, prima di tutto, fissando un \emph{dominio} che è un insieme non vuoto
+  - e del resto può avere proprietà qualsiasi - che si intende come un universo del
+  discorso su cui si dà appunto l'interpretazione. Poi si definisce un insieme
+  di relazioni su questo dominio e un insieme di funzioni. Ciò significa che sul dominio
+  si innesta una qualche struttura, una relazione che, dal punto di vista insiemistico,
+  è un \emph{insieme di n-uple}: si identifica estensionalmente una relazione
+  con la sua controparte insiemistica senza porsi il problema della componente
+  ontologica di essa. Una relazione binaria - qualsiasi cosa essa sia a livello ontologico,
+  e la cosa non è banale - del tipo \bsq{$x$ è minore di $y$} viene identificata come
+  un insieme di coppie ordinate di elementi del dominio. Se il dominio, nell'esempio,
+  è costituito dai numeri naturali, la relazione \bsq{$x$ è minore di $y$} è
+  identificata come l'insieme di tutte le coppie di numeri naturali, tali che il primo
+  elemento della coppia è minore nel senso ordinario del secondo elemento. In
+  questo senso, la coppia $3, 5$ apparterrà alla relazione, mentre invece la
+  coppia $1, 2$ non apparterrà alla relazione. Il concetto si può estendere naturalmente
+  per un numero qualsiasi di elementi, ossia per relazioni n-arie. Nel caso dei predicati
+  monadici, si può semplificare la nozione per cui si hanno banalmente
+  sottoinsiemi del dominio: se la funzione è \bsq{$x$} è dispari, sui numeri naturali
+  sarà il sottoinsieme dell'insieme dei numeri naturali costituito dai numeri dispari.
+
+  \begin{definition}[Struttura di interpretazione $\mathfrak{A}$\footnotemark]
+    \leavevmode \label{Def. Struttur di interpretazione predicativa}%
+    \footnotetext{Qui si è scelto di mostrare la costruzione intera della
+    struttura di interpretazione che è data passo per passo in
+    \cite[257-260]{marlettiArgomentiDiLogica2016}.}%
+    \begin{equation*}
+      \mathfrak{A}= \langle \mathfrak{f}, \mathcal{A}, \mathfrak{F}\rangle
+    \end{equation*}
+    \begin{enumerate}
+      \item $\mathfrak{f}: \mathsf{Oeq_{Q^+}}\mapsto \mathfrak{D}$ dà come significato
+        alle costanti logiche di $Q^{+}$ elementi in una \emph{famiglia
+        $\mathfrak{D}$ di operazioni logiche}: $\mathfrak{D}=\mathfrak{Q}^{\circ}
+        \cup \mathfrak{Q}$, dove:
+        \begin{enumerate}
+          \item $\mathfrak{Q}^{\circ}= \mathsf{Oe_P}$.
+
+          \item $\mathfrak{Q}= \{\mathfrak{q_{\fall}, q_{\fexists}}\}$.
+            Comprende due operazioni di quantificazione, che prendono argomenti nell'insieme
+            potenza $\mathfrak{P}\{\mathsf{V, F}\}$. Tali valori sono definiti
+            dalle operazioni di \emph{universalizzazione} ($\mathfrak{q_{\fall}}$)
+            e di \emph{particolarizzazione} ($\mathfrak{q_{\fexists}}$):
+            \begin{center}
+              \begin{tabular}{c c}
+                $\mathfrak{q_{\fall}}(X) = \begin{cases}\mathsf{F}\text{,~se~} \mathsf{F} \in X\text{.} \\ \mathsf{V}\text{~ altrimenti.}\end{cases}$ & $\mathfrak{q_{\fexists}}(X) = \begin{cases}\mathsf{V}\text{,~se~} \mathsf{V} \in X\text{.} \\ \mathsf{F}\text{~ altrimenti.}\end{cases}$
+              \end{tabular}
+            \end{center}
+        \end{enumerate}
+
+      \item Una \emph{struttura ammissibile}
+        $\mathcal{A}= \langle A, \{R\,_{i}\}_{i \in I}, \{ f_{j}\}_{j \in J}\rangle$.
+        \begin{enumerate}
+          \item $A$ è un insieme non vuoto chiamato il \emph{dominio} di
+            individui (o universo) della struttura $\mathcal{A}$;
+
+          \item $I$ e $J$ sono sottoinsiemi (anche vuoti) dei numeri naturali tramite
+            i quali sono enumerate, rispettivamente, relazioni e funzioni sul dominio
+            $A$.
+
+          \item per ogni $i \in I$ e per ogni $j \in J$ è precisato a quanti posti
+            o argomenti sono, rispettivamente, $R\,_{i}$ e $f_{i}$ nel senso che:
+            \begin{enumerate}
+              \item Esiste una funzione $\alpha$ tale che per $i \in I$,
+                $\alpha_{i}$ specifica il numero di argomenti di $R\,_{i}$.
+
+              \item Esiste una funzione $\alpha$ tale che per $j \in J$,
+                $\alpha_{j}$ specifica il numero di argomenti di $f_{j}$.
+            \end{enumerate}
+
+          \item $\{R\,_{i}\}_{i \in I}$ è una famiglia di relazioni finite su $A$
+            e $\{ f_{j}\}_{j \in J}$ una famiglia di operazioni finite su $A$ - ossia:
+            \begin{enumerate}
+              \item Per ogni $i \in I$ vale $R\,_{i}\subseteq A^{\alpha(i)}$.
+
+              \item Per ogni $j \in J$ vale $f_{j}\subseteq A^{\alpha(j) + 1}$ e $f
+                _{j}(a_{1}, \dots , a_{\alpha(j)}) \in A$ se $\langle a_{1}, \dots
+                , a_{\alpha(j)}\rangle \in A^{\alpha(j)}$.
+            \end{enumerate}
+
+          \item Semantica delle variabili logiche: $\mathfrak{F}$ è una funzione
+            delle variabili logiche del linguaggio agli insiemi nella struttura
+            ammissibile $\mathcal{A}$ il cui comportamento è fissato nelle
+            condizioni seguenti:
+            \begin{enumerate}
+              \item $\mathfrak{F}(R_{n}) \in \{R\,_{i}\}_{i \in I}$, dove
+                $\mathfrak{F}(R_{n}) \subseteq A^{\alpha(n)}$.
+
+              \item $\mathfrak{F}(f_{n}) \in \{f_{i}\}_{j \in J}$, dove
+                $\mathfrak{F}(f_{n}):A^{\alpha(n)}\mapsto A$.
+
+              \item $\mathfrak{F}(e_{n}) \in A$.
+            \end{enumerate}
+        \end{enumerate}
+    \end{enumerate}
+  \end{definition}
+
+  Si è fatto l'esempio dell'operazione di moltiplicazione sui numeri naturali, ora,
+  si può avere una struttura di interpretazione tale per cui $A$ sia costituito
+  dai numeri naturali, e poi si può ad esempio mettere un simbolo $f_{1}$ di relazione
+  unaria come \bsq{l'essere dispari}. Ci sarà allora un numero di relazioni unarie
+  (che equivale dunque a meri sottoinsiemi) $R_{1}$, ossia delle sottoclassi in
+  cui l'unico elemento di ogni una di esse è un numero dispari. Si può mettere anche
+  un simbolo $f_{2}$ di operazione binaria per la moltiplicazione che funziona analogamente,
+  soltanto che le relazioni nel dominio saranno coppie ordinate anziché elementi
+  del dominio. Questa è una possibile struttura per il linguaggio dell'aritmetica.
+  Si vuole dire che sul dominio siano definibili operazioni a un numero
+  qualunque di argomenti.
+
+  Ricapitolando, si ha un insieme non vuoto detto dominio (finito o infinito),
+  un insieme di relazioni in senso insiemistico, e un insieme di operazioni sul dominio,
+  anch'esse, a loro volta, definibili in senso insiemistico: un'operazione da n-uple
+  elementi la si può intendere come un tipo particolare di relazione, ossia una
+  relazione a $n + 1$ posti: $n$ sono gli argomenti, $1$ è il valore. In questo senso,
+  una moltiplicazione in chiave insiemistica la si rappresenta come un'operazione,
+  ossia come una funzione da coppie a elementi, e dunque si configura come une
+  relazione ternaria dove i primi due elementi della coppia ordinata sono gli
+  argomenti e il terzo elemento è il valore per quelli argomenti, e si deve inoltre
+  porre delle restrizioni su questa relazione, perché è una funzione tale che, fissati
+  gli argomenti è determinato il valore: non accadrà mai che ci siano delle
+  coppie dove i primi $n$ elementi sono uguali e l'elemento rimanente diverso; smetterebbe
+  di essere una funzione (nel senso insiemistico di funzione). Fissato o
+  determinato l'argomento o la n-upla di argomenti è determinato univocamente il
+  valore.
+
+  L'interpretazione del linguaggio sarà dunque quella per cui, ad una lettera predicativa
+  $\mathfrak{F}(R_{n})$ si associa una relazione sul dominio. A una lettera
+  predicativa o simbolo relazionale, si associa nell'interpretazione una relazione
+  sul dominio che è un insieme di n-uple ordinate, e a una lettera funzionale
+  $\mathfrak{F}(f_{n})$ si associa un'operazione sul dominio, avendo introdotto un
+  insieme di operazioni sul dominio. Il tutto si fa avendo già fissato come base
+  un insieme non vuoto di oggetti su cui si pongono le relazioni e su cui si
+  fanno le relazioni. La nozione di interpretazione la si dà in quel modo,
+  precisamente per interpretare un linguaggio com'è stato dato nel paragrafo
+  precedente. Per brevità, si userà la seguente notazione per l'interpretazione
+  delle variabili logiche: $R^{\mathcal{A}}_{n}$, $f^{\mathcal{A}}_{n}$, $e^{\mathcal{A}}
+  _{n}$.
+
+  Le \emph{variabili individuali} costituiscono però la difficoltà, e infatti non
+  compare nella definizione della semantica delle variabili logiche, ed è giusto
+  che non ci siano le variabili, che non devono essere interpretate, ma valutate;
+  bisogna assegnare qualche cosa alle variabili - e si vedrà come fare - ma di per
+  sé non devono essere interpretate per la loro natura. Le variabili non
+  denotano un oggetto fissato e specifico, ma assumono un valore. Chiarire il
+  significato delle variabili non è banale, anzi, è stato uno dei grandi
+  progressi della logica ad opera del solito Frege. Sono degli oggetti sintattici
+  che stanno, sì, per oggetti, ma in modo generale. Esse devono essere valutate.
+  Dalle variabili non si può fissare un'interpretazione ma un dominio, cioè quello
+  che in inglese è detto \emph{range}, cioè l'ambito su cui la variabile \bsq{scorre},
+  l'insieme di oggetti che possono essere valori della variabile.
+  % Qua ci starebbe approfondire con la successione definita nel
+  % manuale. Cfr. p. 260.
+
+  \subsubsection{Termini, formule e interpretazioni}
+
+  L'insieme dei termini viene definito ricorsivamente, vale a dire una definizione
+  induttiva dei termini: si hanno quelli atomici, e quelli in generale. I primi
+  sono le \emph{variabili individuali} e le \emph{costanti individuali}; i secondi,
+  costruiti a partire da questi termini atomici, si costruiscono utilizzando le lettere
+  funzionali - \emph{non} le lettere predicative, che costituiscono appunto una predicazione,
+  mentre quello che importa nel caso dei termini è che essi siano espressioni
+  che denotano oggetti, individui. Ora, essi si possono denotare o come valori di
+  variabili, o come interpretazioni di costanti, oppure come il valore di un'operazione
+  per gli oggetti che sono denotati da certi termini:
+
+  \begin{definition}[Termine di $\mathsf{Q^+}$: $\mathsf{Te_{Q^+}}$]
+    \leavevmode
+    \begin{enumerate}
+      \item $\mathsf{TeAt}~::=~ x ~|~ c$.
+
+      \item $\mathsf{Te}\{t : s, u\} ~::=~ \mathsf{TeAt}~|~ f_{n}t_{1}, \dots, t_{\triangleright(n)}$.
+    \end{enumerate}
+  \end{definition}
+
+  Quello che si intende nella definizione dei termini generali è che il termine
+  più complesso è costituito a partire dai terimini già definiti
+  $t_{1}, \dots, t_{\triangleright(n)}$, applicando il simbolo $f_{n}$ di funzione.
+  C'è un'applicazione funzionale di una lettera funzionale a certi termini già
+  dati che \emph{a loro volta possono già contenere delle lettere funzionali},
+  oltre a contenere termini atomici. Il termine che si scrive con l'applicazione rappresenta
+  non la funzione, ma il valore dei denotati di un termine, il risultato. Per
+  fare un esempio banale, quando si scrive $3 \times 2$ si intende $6$; non è la
+  moltiplicazione, ma è un numero.
+
+  \subsubsection{Formule}
+
+  Si avranno delle formule atomiche e poi delle formule in generale, come nel caso
+  del linguaggio proposizionale, solo che qui la vincenda è più complessa.
+
+  \begin{definition}[Formula di $\mathsf{Q^+}: \mathsf{Fo_{Q^+}}$]
+    \leavevmode
+    \begin{enumerate}
+      \item $\mathsf{FoAt_{Q^+}}~::=~ R_{n}t_{1}, \dots, t_{\triangleright(n)}$.
+
+      \item $\mathsf{Fo}\{\phi, \psi, \chi, \varphi\} ~: :=~ \mathsf{FoAt}~|~ \lnot
+        (\phi ) ~|~ (\phi) \otimes (\psi) ~|~ \fall x (\phi ) ~|~ \exists x (\psi
+        )$\autocite[\autocap{c}fr.][261]{marlettiArgomentiDiLogica2016}.
+    \end{enumerate}
+  \end{definition}
+
+  Una formula atomica è dunque ciò che risulta da una lettera predicativa a $n$ posti
+  a un certo numero di termini $t_{\triangleright(n)}$. La differenza essenziale
+  fra i termini e le formula atomiche è che, da un punto di vista sintattico l'una
+  definisce un termine e quindi denota un individuo, mentre l'altra, una volta fissata
+  l'interpretazione di $t_{1}, \dots, t_{\triangleright(n)}$ si ha un enunciato da
+  cui si ottiene un oggetto, che è il valore della funzione per quelli argomenti;
+  qualcosa che si valuta come vero o falso rispetto all'interpretazione e alla valutazione
+  delle variabili che eventualmente vi compaiano. Infine, si possono definire induttivamente
+  le formule come accade nel caso enunciativo, con l'unica differenza che qua vi
+  si aggiungono i quantificatori. Si deve notare che il quantificatore non può mai
+  stare senza una variabile, e non è detto che la variabile del quantificatore
+  occorra nella formula, per quanto sia poco ortodosso (questi vengono detti
+  quantificatori vacui). Il quantificatore esprime una generalità, e lo può fare universalmente
+  o esistenzialmente, e si noti che si parla in termini di \bsq{generalità} anche
+  nel caso esistenziale. Ciò perché essenzialmente il quantificatore è un
+  operatore che introduce qualche cosa che semanticamente fa riferimento all'intero
+  dominio su sui vale la variabile. Si vuole dire che per la valutazione di una formula
+  contenente un quantificatore esistenziale non basta guardare a una parte del dominio,
+  ma alla totalità di esso. Si deve vedere se esiste un oggetto avente una data proprietà
+  nell'intero dominio; certo che una volta trovato l'oggetto basta quello, per cui
+  ci si può anche dimenticare degli altri elementi, ma il punto è che quando si
+  dice che \bsq{esiste qualcosa che è tale}, vuol dire che nel dominio esiste un
+  oggetto che ha quella proprietà. Proprio per questo ci dev'essere sempre la variabile
+  che dice non solo sintatticamente un elemento che ha questa generalità, ma
+  perché si devono avere riferimenti distinti da altri riferimenti di questo
+  tipo. Se uno deve dire che \bsq{ognuno conosce qualcuno}: $\fall v_{1}\exists v
+  _{2}(C_{v_1 v_2})$, la variabile è indispensabile perché determina dove l'operatore
+  agisce nella formula, e si devono usare variabili diverse, perché altrimenti
+  sarebbe impossibile esprimere un enunciato del genere. Si devono avere due variabili
+  in modo da poter fare due valutazioni indipendenti.
+
+  \subsubsection{Interpretazioni}
+
+  Fin qua l'interpretazione del vocabolario. A questo punto si deve andare, a
+  partire da essa, alla nozione di \emph{valutazione di un termine e di una
+  formula} in vista della definizione della verità, scopo naturale della semantica.
+  Come si è accennato prima, a livello semantico le variabili hanno una prerogativa
+  particolare in quanto, nonostante stiano per individui, esprimono \emph{nel
+  linguaggio} la generalità - questa è una novità rispetto alla linguistica e la
+  semantica dei linguaggi naturali. Il problema è dunque quello di trovare un modo
+  per esprimere il significato di formule in cui compaiono operatori di generalità.
+  Si deve cioè fare una \emph{semantica che consideri l'assegnazione di tutti i
+  possibili elementi del dominio alla variabile} al fine della valutazione della formula
+  in cui essa compare.
+
+  Se a livello enunciativo la valutazione è un'assegnazione, qua invece si
+  considerano tutte le sequenze numerabili del dominio designate per
+  $\sigma_{n}$. Da far rilievo è che si parla in termini di \emph{sequenza} e
+  non di insieme, e quindi si ha l'ordine dei numeri naturali (primo, secondo,
+  terzo, \dots, n-esimo). Insiemisticamente è una funzione da $n$ nel dominio, ossia
+  che conferisce un ordine fra gli elementi che vi appartengono - e non è detto che
+  siano diversi; possono essere a piacere. Dunque nella semantica si considerano tutte
+  le possibili sequenze numerabili di elementi del dominio. Si entra in un
+  infinito superiore che è quello del continuo. Avendo una quantità numerabile di
+  variabili, le sequenze fungono da assegnazioni di valore di verità alle
+  variabili: in questo senso una sequenza $\sigma_{1}$ assegna un valore alle variabili
+  $v_{1}$, $v_{2}$, $\dots$. Nel considerare dunque tutte le possibili sequenze
+  si hanno tutte le possibili valutazioni delle variabili. È in questo modo che si
+  può dare un significato alla generalità espressa dalle variabili individuali\autocite[\autocap{c}fr.][262-263]{marlettiArgomentiDiLogica2016}.
+
+  % Visto che queste nozioni complesse si lascia la trascrizione
+  % originale: Si entra in un infinito superiore che è quello del
+  % continuo. Si dà uno spazio di Cantor che ha lo stesso numero di
+  % elementi tra il continuo dell'uno al zero, nell'ordine
+  % dell'irrazionale, anche avendo due elementi [R]. Quello che importa
+  % è dunque introdurre questo apparato di % sequenze. A cosa servono?
+  % Se si ha una quantità numerabile di variabili, queste sequenze
+  % fungono da assegnazioni di valore alle variabili. Quindi una
+  % sequenza $\sigma_1$ assegna un elemento alla variabile $v_1$. È un
+  % modo per assegnare valori alle variabili. Quindi se si considerano
+  % tutte le sequenze is hanno tutte le possibili valutazioni delle
+  % variabili [R!]. In questo modo si ha la generalità. È uno spazio di
+  % Gilbert, in un certo senso.
+
+  Introducendo l'elemento delle successioni si hanno tutti gli strumenti semantici
+  per compiere l'interpretazione di una struttura ammissibile:
+  $\Vert \mu \Vert^{\mathcal{A}}_{\sigma}$. La notazione designa quindi l'interpretazione
+  di una data struttura ammissibile con tutte le successioni possibili riguardo i
+  valori delle variabili. Ora, notevolmente, manca l'elemento $\mathfrak{f}$
+  della struttura d'interpretazione $\mathfrak{A}$. Quest'elemento è reso superfluo
+  a livello notazionale dal fatto che, nell'ambito classico di cui qui ci si
+  occupa, il significato degli operatori logici rimane del tutto invariato \emph{in
+  ogni} struttura ammissibile.
+
+  \begin{definition}[Valutazione di un termine: $\Vert t \Vert^{\mathcal{A}}_{\sigma}$]
+    \begin{equation*}
+      \Vert t \Vert^{\mathcal{A}}_{\sigma}~=::~ v_{n}: \sigma_{n}~ |~ c : c^{\mathcal{A}}
+      ~|~ F^{m}t_{1}, \dots t_{m}: (F^{m})^{\mathcal{A}}(\Vert t_{1}\Vert^{\mathcal{A}}
+      _{\sigma}, \dots, \Vert t_{n}\Vert^{\mathcal{A}}_{\sigma}).
+    \end{equation*}
+  \end{definition}
+  La definizione è di carattere induttivo. Se un termine è composto di una variabile,
+  ad essa assegna un elemento determinato da una sequenza di valori; se è una costante
+  individuale assegna un elemento del dominio secondo la struttura ammissibile;
+  se un termine invece è composto da una lettera funzionale $F$ con arietà $m$, i
+  valori della lettera saranno a loro volta termini $t$ (che siano variabili, costanti,
+  o termini di complessità qualsiasi), e dunque si assegneranno ad essi, nella valutazione,
+  dei valori a seconda della struttura ammissibile e delle successioni in caso
+  vi compaiano variabili individuali.
+
+  \begin{definition}[Valutazione di una formula: $\Vert \phi \Vert^{\mathcal{A}}_{\sigma}$]
+    \leavevmode
+    \begin{enumerate}
+      \item $\Vert \phi \Vert^{\mathcal{A}}_{\sigma}~::= ~ R^{m}t_{1}\dots t_{n}:
+        %
+        \begin{cases}
+          \mathsf{V}~\text{sse}~ \langle \Vert t_{1}\Vert^{\mathcal{A}}_{\sigma}, \dots, \Vert t_{m}\Vert^{\mathcal{A}}_{\sigma}\rangle \in (R^{m})^{\mathcal{A}}    \\
+          \mathsf{F}~\text{sse}~ \langle \Vert t_{1}\Vert^{\mathcal{A}}_{\sigma}, \dots, \Vert t_{m}\Vert^{\mathcal{A}}_{\sigma}\rangle \notin (R^{m})^{\mathcal{A}}
+        \end{cases}$
+
+      \item $\lnot \psi: \mathfrak{f}(\lnot)(\Vert \psi \Vert^{\mathcal{A}}_{\sigma}
+        )$
+
+      \item $\chi \otimes \psi : \mathfrak{f}(\otimes)(\Vert \chi \Vert^{\mathcal{A}}
+        _{\sigma}, \Vert \psi \Vert^{\mathcal{A}}_{\sigma})$
+
+      \item $\fall_{v_n}\psi ~~ \mathfrak{f}(\fall)\{\Vert \psi \Vert^{A}_{\sigma^n_a}
+        \}~a \in A$
+
+      \item $\exists_{v_n}\psi ~~ \mathfrak{f}(\exists)\{ \Vert \psi \Vert^{A}_{\sigma^n_a}
+        \}~a \in A$
+    \end{enumerate}
+  \end{definition}
+
+  La definizione induttiva di formula segue la definizione sintattica di formula ben
+  formata. Si ha quindi naturalmente come base la valutazione delle formule
+  atomiche ovvero quelle costituite da una lettera predicativa seguita da
+  termini con forma generale $R^{m}t_{1}\dots t_{n}$. Se una formula ben formata è
+  dunque una lettera predicativa applicata a una serie di termini secondo l'arietà,
+  qual'è il valore di tale formula nella successione $\sigma$ e nella struttura
+  ammissibile $\mathcal{A}$? In tanto, essendo una formula atomica, e fissando il
+  valore delle variabili, risulterà un'entità dotata di un valore di verità. Si avrà
+  quindi o il vero o il falso perché è fissata la denotazione dei termini, la
+  lettera predicativa è stata interpretata, e quindi è tutto determinato perché si
+  abbia un enunciato che è vero o falso. Ora, per stabilire il valore di verità della
+  formula si dice, per definizione, che una formula \emph{vera} se \emph{i
+  denotati dei termini $t_{1}\dots t_{1}$ (che sono oggetti del dominio) stanno
+  nella relazione che interpreta la lettera predicativa, vale a dire,
+  costituiscono una n-upla di valori che appartiene a quella relazione sul
+  dominio su cui è interpretata la lettera predicativa}; la formula è altrimenti
+  \emph{falsa}. Questo è un modo generale per dire, ad esempio in un enunciato del
+  tipo \textquote{Giovanni conosce Chiara}, che la relazione \bsq{conoscere}
+  applicata a \bsq{Giovanni} e \bsq{Chiara} è vera quando gli oggetti assegnati
+  rispettivamente a \bsq{Giovanni} e \bsq{Chiara} stanno in quella relazione che
+  è assegnata a \bsq{conoscenza}. Invece, se nell'enunciato si avessero delle variabili,
+  la sequenza $\sigma$ sarebbe proprio prefissata dalla notazione per poter
+  parlare di oggetti determinati, e a quel punto si va a vedere se quelli oggetti
+  in quell'ordine stanno in quella relazione su cui si è interpretato il predicato.
+
+  Per quanto riguarda le formule costruite mediante connettivi, basta riprodurre
+  le clausole della logica proposizionale, ad esempio, una sequenza soddisfa la
+  negazione di una formula se non soddisfa la formula; analogamente per gli altri
+  connettivi a seconda della loro funzione di verità. Il caso interessante, naturalmente,
+  è quello dei \emph{quantificatori}. Prima di tutto, è qui che entra in gioco veramente
+  l'apparato delle sequenze, perché fin'ora si potrebbe banalmente dare un
+  valore alle variabili e compiere la valutazione; qui invece \emph{si ha a che
+  fare con la generalità}. Se si deve fare la valutazione di una formula contenente
+  un quantificatore universale si deve andare a vedere non solo la successione $\sigma$,
+  ma \emph{tutte le successioni che sono identiche a $\sigma$, tranne che differiscono
+  eventualmente nell'$n +1$-esimo posto\autocite[\autocap{c}fr.][260]{marlettiArgomentiDiLogica2016},
+  vale a dire, che differiscono da $\sigma$ per il valore che assegnano alla
+  variabile su cui si esercita la quantificazione}. Si va a vedere quindi il
+  valore della sottoformula --quella su cui opera il quantificatore-- per tutte
+  le sequenze che differiscono dalla sequenza originaria per il valore che danno
+  alla variabili che compaiono nella formula. In questo modo si tengono presenti \emph{tutti
+  i valori possibili della sottoformula su cui agisce il quantificatore}. \emph{Se
+  per tutti questi casi la sottoformula ha il valore vero} (e qui scatta l'induzione
+  perché la sottoformula è naturalmente più semplice e quindi questo si sa già), \emph{allora
+  la sottoformula quantificata ha il valore vero}. Nel caso del quantificatore esistenziale
+  il processo è il medesimo, tranne che nella valutazione si va a vedere se
+  \emph{c'è almeno una successione che soddisfa la sottoformula, e se c'è la formula
+  è vera}. Ad esempio, una formula quantificata del tipo $\fall x P^{1}x$ è soddisfata
+  da una certa successione quando, assegnando qualsiasi elemento del dominio
+  alla variabile $x$ (il cui vale a dire valutando tutte le successioni) si
+  ottiene sempre una formula vera; nel caso dell'esistenziale si deve ottenere almeno
+  una formula vera. È tuttavia importante tener presente che \emph{si prendono
+  tutte le successioni che differiscono solo nel punto della variabile che si
+  sta valutando}; tutto il resto\footnote{Qua si deve fare una piccola
+  precisazione. Quando si valuta una formula in cui compaiono solo certe variabili,
+  ai fini della sua valutazione, basta considerare gli assegnamenti su quella variabile,
+  ossia quelli che coincidono su quelle variabili, e se eventualmente differiscono
+  su altre variabili che non compaiono nella formula, essi sono irrilevanti. Vale
+  a dire, ai fini della valutazione di una formula contenente certe variabili
+  conta solo l'assegnamento a quelle variabili e non alle altre che non
+  compaiono nella formula. Questo è ciò che si chiama il \emph{lemma di
+  coincidenza}.} si mantiene fisso poiché si sta valutando il quantificatore di quella
+  specifica variabile, e nulla osta naturalmente che ci siano altri
+  quantificatori o variabili \emph{libere} (ossia non quantificata; tutte le altre
+  si dicono \emph{vincolate}). Quindi, secondo la valutazione di formule che contengono
+  quantificatori, si applica l'operazione ($\mathfrak{f}(\fall)$ oppure $\mathfrak{f}
+  (\exists)$) sul quantificatore all'insieme di tutti i valori possibili della
+  sottoformula per $a \in A$, cioè per l'oggetto assegnato appartenente al dominio.
+  Si noti, infine, che la definizione induttiva funziona perché si definisce il
+  valore della formula quantificata sulla base del valore delle sue sottoformule,
+  in particolare della sottoformula in cui si toglie il quantificatore e rimane la
+  variabile libera.
+
+  \subsubsection{Soddisfacimento e verità}
+
+  In tanto, si avrà che data una qualunque struttura e data una qualunque successione
+  $\sigma$, la formula assume un valore di verità secondo il principio di
+  bivalenza. Essa richiede un valore perché l'interpretazione valuta tutte le costanti
+  non logiche, e mediante le successioni viene fissato il valore delle variabili.
+  Quindi, anche se la formula contiene variabili libere, il suo valore di verità è
+  già determinato. Detto ciò, si prosegue con altre definizioni della semantica:
+
+  \begin{definition}[Soddisfazione e Soddiscibilità]
+    \leavevmode
+    \begin{enumerate}
+      \item La formula $\phi$ è soddisfata in $\mathcal{A}$ da $\sigma$ (:
+        $\vDash^{\mathcal{A}}_{\sigma}\phi$) sse $\Vert \phi \Vert^{\mathcal{A}}_{\sigma}
+        = \mathsf{V}$.
+
+      \item La formula $\phi$ è soddisfata in $\mathcal{A}$ sse, per qualche
+        $\sigma \in \Sigma_{A}$, $\vDash^{\mathcal{A}}_{\sigma}\phi$.
+
+      \item La formula $\phi$ è soddisfacibile sse è soddisfata in qualche $\mathcal{A}$\autocite[\autocap{c}fr.][264-265]{marlettiArgomentiDiLogica2016}.
+    \end{enumerate}
+  \end{definition}
+
+  Poi c'è la definizione di \emph{soddisfazione}\autocite[\autocap{c}fr.][definizione
+  287, \pno~265]{marlettiArgomentiDiLogica2016}, e la differenza con la
+  definizione data precedentemente nella struttura ammissibile\footnote{Cfr. def.
+  \ref{Def. Struttur di interpretazione predicativa}, p.
+  \pageref{Def. Struttur di interpretazione predicativa}.} è che là si usa la definizione
+  di operazione e la si applica a un certo insieme, vale a dire, nel caso del quantificatore
+  universale, all'insieme di valori di verità; qui, invece, si utilizza la quantificazione
+  universale nel metalinguaggio per definire il valore della quantificazione universale
+  nel linguaggio oggetto. Il processo è analogo per il quantificatore
+  esistenziale.
+
+  % Osservazioni sui quantificatori da vedere; questione della
+  % sostituzione, sono operazioni che descritte in modo preciso sono
+  % piuttosto complicate, e darne una semantica lo è altrettanto. Tanto
+  % che nella sostituzione di lettere predicative o funzionali (cosa che
+  % nel nostro linguaggio non si fa) può produrre addirittura paradossi.
+  % Questo non è in programme. Si ha il paradosso di Russell e altri.
+  % Questo non va in programma.
+
+  \subsubsection{Verità, validità e conseguenza}
+
+  Fin'ora si è vista la valutazione di formule in generale, vale a dire formule che
+  possono contenere \emph{variabili libere} (cioè variabili non quantificate). Su
+  queste formule, naturalmente, non ha senso chiedersi se siano vere o false prima
+  dell'assegnamento. Dunque non ha senso chiedersi se la formula ben formata
+  $Px$, fissata l'interpretazione di $P$ è vera o falsa. Dev'essere prima detto
+  come valutare la variabile. Quando in una formula non ci sono variabili libere (sia
+  perché la formula contiene solo costanti, oppure perché tutte le variabili che vi
+  compaiono sono quantificate), cioè quando è una \emph{formula chiusa}, sì che ha
+  senso chiedersi sul valore di verità della formula: si ha a che fare con un
+  \emph{enunciato}. Da ciò segue che, se una certa formula è un enunciato, ossia
+  che non ha variabili libere, allora, o tutte le successioni la soddisfano, o non
+  la soddisfa nessuna.
+  \begin{definition}
+    Se $\phi$ è un enunciato: per ogni successione $\sigma \in \Sigma_{A}$ vale
+    $\vDash^{\mathcal{A}}\phi$, o per nessuna successione $\sigma \in \Sigma_{A}$
+    vale $\vDash^{\mathcal{A}}\phi$\autocite[teorema 314, \pno~279]{marlettiArgomentiDiLogica2016}.
+  \end{definition}
+  Una volta stabilito questo si può dare la definizione di verità di un
+  enunciato. Esso è vero in una certa interpretazione --e a questo punto si può lasciare
+  cadere il riferimento alle successioni perché non si devono più valutare le variabili--
+  se è soddisfato in quell'interpretazione, cioè se esiste almeno una
+  successione che lo soddisfa, falso nel caso opposto. Ma perché ha senso questa
+  definizione? Perché posso dire che se l'enunciato è soddisfato allora è vero?
+  Perché se una successione soddisfa un enunciato, allora tutte lo soddisfano?
+  Partendo da un enunciato contenente solo costanti individuali è vero o falso
+  in base alla struttura e non si deve valutare nulla perché non ci sono
+  variabili. Quindi è ovvio che ogni successione possa scegliere per valutare le variabili
+  è inutile perché le successioni sono irrilevanti. Supponendo invece che l'enunciato
+  contenga almeno una variabile quantificata, cosa vuol dire che una successione soddisfa
+  $\fall x Px$? Per definizione vuol dire che il valore è vero per quella
+  successione, ed essendo quantificato universalmente vuol dire che tutte le successioni
+  che differiscono da $\sigma$ nell'elemento assegnato a $x$ soddisfano $Px$ (e
+  perché si ha nella formula una sola variabile non ci sono elementi fissi. L'insieme
+  di tutte le successioni che variano per il valore che assegnano a $x$ è estensionalmente
+  identico all'insieme di tutte le successioni). Viceversa, ovviamente, se tutte le
+  successioni soddisfano una formula, allora a maggior ragione ciascuna. Poi si generalizza
+  al caso con più variabili, e la cosa continua a valere perché se la formula è
+  un enunciato, allora tutte le variabili sono quantificate, e quindi niente
+  nella formula rimane fermo, e si devono valutare quindi tutte le successioni possibili,
+  e quindi basta che sia una successione che soddisfi perché tutte soddisfino, e quindi,
+  o tutte o nessuna. \emph{Allora, se tutte le successioni la soddisfano la formula
+  è detta vera; se almeno una sequenza non la soddisfa la formula è detta falsa}.
+  $\fall x Px$ risulta dunque vera in una certa interpretazione se nel dominio di
+  quell'interpretazione tutto ha la proprietà espressa da $P$. Quando si dice
+  che tutte le successioni soddisfano la formula, vuol dire che qualsiasi elemento
+  sia assegnato a $x$ si avrà che quell'elemento appartiene all'estensione di $P$,
+  che è fissata dall'interpretazione.
+
+  E una volta che si ha una nozione di verità, come avveniva nel caso proposizionale,
+  si può avere la definizione di modello, di conseguenza e tutto quello che serve,
+  e ora si vedranno queste definizioni.
+  \begin{definition}
+    Un enunciato $\phi$ è vero in $\mathcal{A}$ (: $\vDash^{\mathcal{A}}\phi$) sse
+    è soddisfato in $\mathcal{A}$\autocite[definizione 115, \pno~279]{marlettiArgomentiDiLogica2016}.
+  \end{definition}
+  Questo vale a dire che un enunciato è vero in $\mathcal{A}$ \emph{sse tutte le
+  sequenze $\sigma \in \Sigma$ lo soddisfano\autocite[\autocap{c}fr.][279-280]{marlettiArgomentiDiLogica2016}}.
+  Ora, questa nozione vale per tutte le formule in generale, in realtà anche per quelle
+  contenenti variabili libere: \emph{la verità di una formula aperta corrisponde
+  alla verità della sua quantificazione universale}, cioè la formula ottenuta
+  dalla formula aperta quantificando universalmente tutte le variabili. Questo è soltanto
+  un modo per poter assegnare la nozione di verità alle formule aperte, cosa che
+  di per sé non ha senso poiché si sa che una formula aperta non è né vera né
+  falsa perché bisogna vedere cosa succede con l'assegnazione di elementi alle
+  variabili, come si è detto. Se uno vuole dare una definizione generale di
+  verità, un modo ragionevole per darla è dire che una formula come $Px$ è vera (e
+  non semplicemente soddisfata) per traslato se è vera $\fall x Px$. Questo è
+  utile allo scopo di avere una nozione unica di verità che valga per tutte le
+  formule, sia chiuse che non chiuse\autocite[\autocap{c}fr.][281]{marlettiArgomentiDiLogica2016}.
+
+  \begin{definition}[Modello]
+    \leavevmode
+    \begin{enumerate}
+      \item $\langle \mathcal{A}, \sigma \rangle$ soddisfa $\Delta$ (:
+        $\mathsf{Mod}_{\mathcal{A}, \sigma}(\Delta)$) sse per ogni $\chi \in \Delta$
+        vale $\vDash^{\mathcal{A}}_{\sigma}\chi$.
+
+      \item $\mathcal{A}$ è modello di $\Gamma$ (: $\vDash^{\mathcal{A}}\Gamma$
+        o $\mathsf{Mod}_{\mathcal{A}}(\Gamma)$) sse per ogni $\chi \in \Gamma$ vale
+        $\vDash^{\mathcal{A}}\chi$.
+
+      \item $\mathsf{Mod}(\Gamma) = \{\mathcal{A}~|~ \mathsf{Mod}_{\mathcal{A}}(\Gamma
+        )\}$.
+    \end{enumerate}
+  \end{definition}
+  A questo punto si ha la nozione di \emph{modello}. Supponendo di avere un
+  insieme $\Delta$ di formula, si dice che la coppia costituita da un'interpretazione
+  $\mathcal{A}$ e una successione $\sigma$, soddisfa $\Delta$ sse per ogni
+  formula $\chi$ in $\Delta$ si ha $\vDash^{\mathcal{A}}_{\sigma}\chi$. Cioè, in
+  modo più naturale, una sequenza soddisfa un insieme di formule in un'interpretazione
+  quando soddisfa ogni elemento di quell'insieme. Dopodiché si dice che una
+  certa interpretazione $\mathcal{A}$ è modello di un insieme $\Gamma$ di
+  formule sse per ogni $\chi \in \Gamma$, $\chi$ è vera in $\mathcal{A}$. Quindi
+  una struttura è modello di un insieme di formule se rende vere tutte le
+  formule nell'insieme, come del resto avveniva a livello proposizionale. Poi si
+  scrive che
+  $\mathsf{Mod}(\Gamma) = \{\mathcal{A}~|~ \mathsf{Mod}_{\mathcal{A}}(\Gamma )\}$,
+  ossia che i modelli di $\Gamma$ è l'insieme di tutte le strutture che sono modello
+  di $\Gamma$.
+
+  \begin{definition}[Validità]
+    Una formula predicativa $\phi$ è logicamente valida (: $\vDash \phi$) sse $\mathsf{Mos}
+    _{\mathcal{A}, \sigma}(\phi)$ per ogni coppia $\langle \mathcal{A}, \sigma \rangle$
+    dove $\sigma \in \Sigma_{\mathcal{A}}$\autocite[definizione 324, \pno~282]{marlettiArgomentiDiLogica2016}.
+  \end{definition}
+  A questo punto si possono dare le nozioni di \emph{validità} e di \emph{conseguenza}.
+  Le formule valide saranno quelle che sono vere soltanto per la loro forma
+  logica, cioè soltanto per via del significato delle costanti logiche, e quindi
+  per via dei connettivi e dei quantificatori. Così come le formule valide a livello
+  proposizionale erano le tautologie la cui verità dipendeva esclusivamente dalla
+  loro forma logica, in particolare dalla loro struttura sulla base delle
+  operazioni vero-funzionali, altrettanto qui le formule valide sono quelle che risultano
+  vere in virtù del significato delle costanti logiche e quindi la cui verità non
+  dipende dal significato della variabili logiche, e quindi non dipende dalle
+  interpretazioni. Quindi ciò porta alla definizione che \emph{una formula
+  predicativa è logicamente valida se è soddisfata da tutte le sequenze in tutte
+  le interpretazioni}, ovvero se si dice vera in tutte le interpretazioni. Un
+  esempio banale di una formula logicamente valida tipicamente predicativa è
+  $\fall x (Px \to \exists y (Py))$, e questo esempio non si può formulare a livello
+  proposizionale.
+
+  \begin{definition}[Conseguenza logica]
+    $\phi$ è conseguenza logica di $\Gamma$ (: $\Gamma \vDash \phi$) sse per ogni
+    coppia $\langle \mathcal{A}, \sigma \rangle$, tale che $\mathcal{A}$ è una
+    struttura ammissibile e $\sigma \in \Sigma_{\mathcal{A}}$: se $\mathsf{Mod}_{\mathcal{A},
+    \sigma}(\Gamma)$, allora $\mathsf{Mod}_{\mathcal{A}, \sigma}(\phi)$\autocite[\autocap{c}fr.][definizione
+    327, \pno~283]{marlettiArgomentiDiLogica2016}.
+  \end{definition}
+  La definizione di conseguenza dice che $\phi$ è conseguenza di un insieme $\Gamma$
+  di formule sse la sequenza $\sigma$, nel soddisfare tutte le formule in
+  $\Gamma$ nell'interpretazione $\mathcal{A}$, soddisfa $\phi$, in ogni sequenza
+  in ogni interpretazione. Ora, non si può semplicemente dire che
+  $\Gamma \vDash \phi$ sse $\mathsf{Mod}(\Gamma) \subseteq \mathsf{Mod}(\phi)$. Una
+  tale definizione è adatta alle formule chiuse, ma quando si ha a che fare con
+  formule generali - e si può anche volere un legame di conseguenza tra formule
+  aperte, ad esempio: $Px, Qx \vDash Px$ - \emph{si deve fare entrare le
+  successioni nella definizione}\autocite[\autocap{c}fr.][282-283]{marlettiArgomentiDiLogica2016}.
+
+  A questo punto c'è una serie di proprietà naturali della conseguenza logica
+  che corrispondono alle proprietà della conseguenza logica del linguaggio
+  proposizionale. Ad esempio, presse formule singole, $\phi \vDash \psi$ sse il condizionale
+  $\phi \to \psi$ è logicamente valido, e così via. Quello che però è interessante
+  è che ci sono delle proprietà che valgono specificamente a livello predicativo,
+  come la conseguenza generalizzata, che si vedrà.
+
+  \subsubsection{Generalizzazione e particolarizzazione}
+
+  Prima di mettere in luce le quattro equivalenze metateoriche che esprimono le
+  proprietà operazionali è opportuno vedere alcune proprietà più semplici della
+  conseguenza logica riguardante le formule quantificate, cioè le proprietà fondamentali
+  di \emph{generalizzazione} e di \emph{particolarizzazione}, sia per il
+  quantificatore universale che per quello esistenziale.
+
+  \begin{theo}
+    \leavevmode
+    \begin{enumerate}
+      \item[PU.] $\fall x \phi \vDash \phi [\stackrel{x}{_{t}}]$.
+
+      \item[GU.] Se $\Gamma \vDash \phi [\stackrel{x}{_{y}}]$, allora, $\Gamma \vDash
+        \fall x \phi$, dove $y$ non è libera in $\Gamma, \phi[x]$.
+
+      \item[PE.] Se $\phi [\stackrel{x}{_{y}}] \vDash \Delta$, allora
+        $\exists x \phi \vDash \Delta$, dove $y$ non è libera in $\Delta, \phi[ x
+        ]$.
+
+      \item[GE.] $\phi [\stackrel{x}{_{t}}] \vDash \exists x \phi$.
+    \end{enumerate}
+  \end{theo}
+
+  Prima di tutto, si parte dal principio di \emph{particolarizzazione dell'universale},
+  che dice che, da $\fall x \phi$ segue logicamente $\phi [\stackrel{x}{_{t}}]$,
+  cioè, ciò che risulta dalla sostituzione di ogni occorrenza di $x$ nella formula
+  $\phi$ con un termine $t$ qualunque su cui non serve fare ipotesi. È chiaro il
+  legame di conseguenza logica nel senso che ogni modello dell'antecedente è
+  modello del succedente: ogni modello dell'universale $\fall x \phi$ è anche modello
+  di ciò che si ottiene sostituendo la variabile $x$ in ogni sua occorrenza in $\phi$
+  con un qualunque termine $t$. Cioè, se $\phi$ vale in qualunque modello per qualunque
+  assegnazione, vale per ogni cosa. Sul termine $t$ non si fa nessuna ipotesi specifica
+  che lo restringa a determinate caratteristiche particolari, perché quello che
+  si ha come base del legame di conseguenza: ciò da cui segue il determinato esempio
+  di $\phi$, è la quantificazione universale di $\phi$. La \emph{generalizzazione
+  esistenziale} è semplicemente la duale di questo processo. Il senso è che, se
+  si ha $\phi$ di qualcosa denotato dal termine $t$ su cui non si fanno
+  particolari ipotesi, allora senz'altro esiste un oggetto $x$ tale che $\phi$,
+  e non serve fare nessuna ipotesi su quello. Si passa dalla considerazione di un
+  singolo elemento di un modello qualunque (perché è un legame di conseguenza) designato
+  dal termine $t$, e si inserisce il quantificatore esistenziale - che non
+  esprime minore generalità di quello universale.
+
+  Più interessanti invece - e lo si vedrà anche per le conseguenze che hanno
+  riguardo alle proprietà operazionali, sono i principi di \emph{generalizzazione
+  universale} e \emph{particolarizzazione esistenziale}. Il primo dice che, se da
+  $\Gamma$ segue logicamente $\phi [\stackrel{x}{_{y}}]$, allora da $\Gamma$
+  segue logicamente che per $\fall x \phi$ non in generale, ma solo nel caso in cui
+  $y$ non è libera né in $\phi[x]$. Dualmente, il secondo principio dice che, se
+  $\phi [\stackrel{x}{_{y}}]$ segue logicamente $\Delta$, allora da $\exists x \phi$
+  segue già logicamente $\Delta$, dove, di nuovo, $y$ non è libera in questa
+  volta $\Delta, \phi[x]$. Qui si sta facendo un'operazione diversa. Nell'una si
+  introduce l'esistenziale a destra, nell'altra l'universale a sinistra.
+
+  La GU dice che da $\Gamma$ si può ottenere la quantificazione universale di $\phi$
+  \emph{con una condizione}, ossia il fatto che la variabile $y$ su cui si aveva l'esemplificazione
+  di $\phi$ non occorra libera (cioè non quantificata) né in $\Gamma$ - l'insieme
+  delle ipotesi - né in $\phi$ perché per generalizzare si deve compiere un passaggio
+  molto impegnativo dal punto di vista semantico, ovvero passare da un esempio
+  singolo di $\phi$ rappresentato mettendo la variabile $y$ e generalizzare
+  introducendo il quantificatore universale. Ora, è chiaro che questo non si può
+  fare \bsq{in generale}. Ad esempio se uno deve dimostrare una proprietà di
+  tutti i triangoli, non si può generalizzare una proprietà di quelli rettangoli a
+  quelli di tipo scaleno e isoscele; analogamente, non si può prendere una proprietà
+  di un numero pari come la divisibilità in due a tutti i numeri naturali. Che
+  cos'è che garantisce la possibilità di fare la generalizzazione? Il fatto,
+  appunto, che $y$ non sia libera né in $\Gamma$, l'insieme delle ipotesi, né in $\phi$,
+  la formula su cui si va a fare la generalizzazione - si intende naturalmente
+  che non sia libera la formula prima della sostituzione; dopo di essa certo che $y$
+  è libera nella formula su cui la sostituzione è fatta. Il punto è che se $y$
+  non è libera né in $\Gamma$ né in $\phi$ ha la funzione di generalità, esprime generalità.
+  In realtà $y$ ha come valore un elemento qualunque del dominio, e allora si può
+  generalizzare; per tornare agli esempi, se si sta considerando un triangolo \emph{qualunque},
+  o un numero naturale \emph{qualunque}, solo allora si può generalizzare. Ciò
+  vuol dire che per qualunque valore si dia alla variabile, la formula $\phi$ risulta
+  vera; ora, il fatto che $y$ non sia libera né in $\Gamma$ né in $\phi$ è ciò che
+  indica che non si fanno ipotesi su quell'oggetto specifico ma si considerano proprietà
+  di oggetti qualunque -- sotto la condizione, naturalmente, che soddisfino
+  $\Gamma$ e $\phi$ (che si sta generalizzando). Se $y$ non è libera in $\Gamma ,
+  \phi$ vuol dire che $\Gamma$ e $\phi$ non dicono nulla di quell'oggetto specifico
+  che eventualmente si può attribuire come valore a $y$, ma dicono qualche cosa
+  di un elemento qualsiasi del dominio di cui non si fanno ipotesi specifiche, e allora
+  si può generalizzare\autocite[\autocap{c}fr.][293]{marlettiArgomentiDiLogica2016}.
+
+  Ci si potrebbe obiettare che per considerare vera una formula con variabili
+  libere si dovrebbe estendere la nozione di verità, poiché il valore di verità della
+  formula dipende appunto del valore della variabile. Però si è detto che
+  conveniva dare una definizione di verità anche per le formule contenenti
+  variabili libere, e si era anche detto che una formula di quel genere è vera in
+  un'interpretazione se è vera la sua chiusura universale, ossia, se le variabili
+  possono essere intese come quantificate universalmente; qui si sta esprimendo
+  fondamentalmente questo principio. Da $y$ si può andare a generalizzare su $x$ perché
+  quell'esempio singolo $[\stackrel{x}{_{y}}]$ da cui si parte in realtà ha carattere
+  di generalità, e lo si vede per il fatto che $y$ non sia libera in
+  $\Gamma, \phi [x]$: immaginando un predicato, vuol dire che niente parla di
+  quell'$y$ specificamente se non è libera, e le ipotesi parleranno di oggetti qualsiasi.
+  Quindi, dall'esempio singolo dove si ha semanticamente (dal punto di vista
+  dell'interpretazione) che gode della proprietà $\phi$, si può passare con
+  nesso di conseguenza logica corretto alla formula quantificata universalmente.
+
+  Per il caso della PE, invece, succede dualmente che, supponendo che $\Delta$ segua
+  logicamente da un singolo esempio di $\phi$, allora delta segue anche da
+  $\exists x \phi$. Se $\Delta$ segue da un'ipotesi su un specifico oggetto,
+  ovvero quello che ha la proprietà espressa da $\phi$, non è ovvio che ci sia un
+  oggetto che, se ha la proprietà $\phi$, dia di nuovo $\Delta$. Questo passo si
+  può fare quando non si fanno ipotesi particolari sull'oggetto, cioè quando l'oggetto
+  è qualunque, e dunque basta che ci sia un oggetto che ha quella proprietà per
+  ottenere quelle conseguenze. Per fare un esempio, sia un certo triangolo un
+  triangolo rettangolo, allora si dimostra un nesso qualsiasi di conseguenza.
+  Ora, quella stessa conseguenza la si può ottenere dalla mera esistenza di un triangolo
+  rettangolo; basta l'ipotesi che esista e ci si ragiona sopra, però si deve fare
+  sempre in condizioni di generalità. Cioè non si devono aver fatto ipotesi
+  specifiche, non si devono dedurre delle proprietà specifiche di quell'oggetto rappresentato
+  da $y$, che non dev'essere libera in $\Delta$ - oltre che nella formula, naturalmente,
+  prima della sostituzione. Cioè non si deve aver dedotto qualcosa che riguarda specificamente
+  quell'oggetto lì, e allora, se si verifica questa condizione, basta che esista
+  un oggetto con quella proprietà, che ce ne sia almeno uno, e si otterrà un
+  $\Delta$, perché questo è un oggetto generale che gode della proprietà $\phi$.
+
+  Il problema è introdurre in una deduzione la generalità, una quantificazione
+  universale, eppure questo si fa continuamente. Quando si dimostrano teoremi in
+  matematica, continuamente si introducono teoremi in forma universale a partire da
+  certe ipotesi che lì sono codificate in $\Gamma$. Ad un certo punto si deduce
+  qualcosa da un esempio e si dice che per ottenere ciò basta che ci sia un
+  oggetto che ha quella proprietà, e non serve che ce ne sia proprio quello lì,
+  ma basta che ce ne sia uno. Inoltre, se si violano queste condizioni si può
+  far saltare il nesso di conseguenza, cioè si possono costruire delle interpretazioni
+  in cui tutte le formule di $\Gamma$ sono vere, e in tutti i modelli di
+  $\Gamma$ vale $\phi y$ eppure ci sono modelli in cui valgono tutte le formule
+  di $\Gamma$, ma c'è un oggetto che non $\phi$.
+
+  \subsubsection{Proprietà operazionali dei connettivi}
+
+  \begin{theo}
+    [Proprietà operazionali dei quantificatori]\leavevmode
+    \begin{enumerate}
+      \item[$\fall$A.] $\fall x \phi, \Gamma \vDash \Delta$ sse $\phi [\stackrel{x}{_{t}}
+        ], \fall x \phi, \Gamma \vDash \Delta$.
+
+      \item[$\fall$C.] $\Gamma \vDash \Delta, \fall x \phi$ sse $\Gamma \vDash \Delta
+        , \phi [\stackrel{x}{_{z}}]$, dove $z$ non occorre in
+        $\Gamma, \Delta, \phi$.
+
+      \item[$\exists$A.] $\exists x \phi, \Gamma \vDash \Delta$ sse $\phi [\stackrel{x}{_{z}}
+        ], \Gamma \vDash \Delta$, dove $z$ non occorre in $\Gamma, \Delta, \phi$.
+
+      \item[$\exists$C.] $\Gamma \vDash \Delta, \exists x \phi$ sse $\Gamma \vDash
+        \Delta , \exists x \phi, \phi [\stackrel{x}{_{t}}]$.
+    \end{enumerate}
+  \end{theo}
+
+  Come si vede, la prima e l'ultima clausola delle operazioni dei quantificatori
+  - di quelle cioè che si aggiungono nel linguaggio predicativo rispetto a
+  quello enunciativo - non sono ristrette, mentre lo sono invece il secondo e il terzo;
+  le prime non sono ristrette per la buona ragione che sono piuttosto chiare e
+  semplici; non creano problemi particolari e non c'è praticamente nulla da dimostrare,
+  mentre sulle altre due c'è da vedere in dettaglio di che cosa si tratta, in modo
+  simile, del resto, a quello che avveniva con la particolarizzazione e l'universalizzazione.
+
+  La prima delle proprietà operazionali ($\fall$A) dice che, se da una formula $\phi$
+  quantificata universalmente insieme a $\Gamma$ segue $\Delta$, allora, da un esempio
+  qualunque di tale formula $\phi [\stackrel{x}{_{t}}]$, più la formula
+  quantificata universalmente, più $\Gamma$, segue $\Delta$, e viceversa. Ora, la
+  dimostrazione di questa è piuttosto banale: da sinistra a destra si dimostra
+  per monotonicità e un indebolimento; da destra a sinistra, invece, si usa la particolarizzazione
+  dell'universale.
+
+  L'ultima delle proprietà operazionali ($\exists$C) dice che, se da $\Gamma$ segue
+  o $\Delta$ oppure $\exists x \phi$ se e solo se da $\Gamma$ segue o $\Delta$ oppure
+  $\exists x \phi$, oppure un esempio qualunque della formula quantificata
+  esistenzialmente. Da destra a destra, analogamente al caso anteriore, si tratta
+  di un indebolimento e di monotonicità (proprietà - vale la pena ricordare -
+  strutturale); nell'altro senso si usa la generalizzazione dell'esistenziale.
+
+  Naturalmente, facendoci caso, si ripete la formula quantificata oltre all'esempio
+  nell'antecedente per $\fall$A e nel conseguente per $\exists$C. Se essa non è ripetuta
+  salta l'equivalenza, perché si avrebbe un esempio singolo da cui non si può
+  fare la generalizzazione, anche fosse esso generale. Nel caso dell'universale, naturalmente
+  è valido dedurre un esempio generale o specifico che ne sarebbe un esempio.
+  Tuttavia, se da un esempio generale segue qualcosa, non è detto che essa segua
+  da tutti gli elementi (sebbene per la GU, se da qualcosa segue un elemento
+  generale, allora seguono tutti gli elementi). Per l'esistenziale, tale
+  quantificatore dice che una determinata sottoformula è vera per almeno un
+  elemento del dominio, ma non dice quale (né se sia generale o meno)\autocite[\autocap{c}fr.][294]{marlettiArgomentiDiLogica2016}.
+
+  La seconda proprietà ($\fall$C) dice che, se da $\Gamma$ segue una formula
+  $\phi$ quantificata universalmente (o $\Delta$), allora, da $\Gamma$ segue
+  qualsiasi esempio generale, cosa che è ovvia (e, come si è visto, segue anche
+  qualsiasi esempio non generale). Si deve però, per curare l'equivalenza fare di
+  nuovo attenzione a $\phi [\stackrel{x}{_{z}}]$, che vuol dire \bsq{ciò che si ottiene in $\phi$ sostituendo ogni occorrenza di $x$ con $z$},
+  dove $z$ è una variabile che non deve comparire né in $\Gamma$ né in $\Delta$
+  né in $\phi$; caratterizzazione che prende un ruolo nella direzione contraria del
+  bicondizionale metateorico in cui \emph{si deve generalizzare passando dal
+  singolo caso all'universale}, e ciò si può fare \emph{purché non si abbiano
+  fato ipotesi su $z$}. Nella dimostrazione si usa la definizione di conseguenza,
+  di verità nell'interpretazione sotto una certa successione, e si fa vedere che,
+  trattando opportunamente le variabili, vale quello che viene detto. Qua
+  interessa spiegare il senso della dimostrazione. Il caso interessante è quello per
+  cui non si ottiene nessuna delle formule in $\Delta$ ma si ottiene $\phi [ \stackrel{x}{_{z}}
+  ]$: come si ottiene $\fall x \phi$ dall'esempio specifico? Facendo sì che la variabile
+  non sia libera (come nel caso della generalizzazione), e, per essere sicuri \emph{si
+  fa in modo perché nemmeno il caso in cui sia vincolata venga considerato}. $z$ non
+  dev'essere quindi né in $\Gamma$ né in $\Delta$ né in $\phi$. Ciò vuol dire
+  che nella formula prima della sostituzione $\phi [x]$, $z$ non compare. Tutto
+  ciò vale a dire che qualsiasi oggetto venga assegnato a $z$ deve avere un
+  carattere di generalità, ed è questa la ragione per cui non si fanno ipotesi su
+  $z$ e non si ottengono conclusioni sugli oggetti che si assegnano ad essa. È
+  questa \emph{generalità} ciò che permette di concludere quello che interessa,
+  cioè la quantificazione universale di $\phi$ a partire dal caso specifico
+  della variabile $z$, che ha come valore un elemento qualunque di ciascun dominio
+  che si stia via a via considerando sotto l'ipotesi del sussistere di quel legame
+  di conseguenza. Per tornare all'esempio, quando si dimostra un teorema sui triangoli,
+  se si prende un \emph{triangolo qualunque} si considera il caso singolo, che
+  però viene generalizzato, e ci si esprime sulla validità del teorema per tutti i
+  triangoli, perché non si sono fatte ipotesi specifiche su quel triangolo se
+  non quelle che erano nell'enunciato del teorema. Si vuole dire che, se $z$
+  indica un oggetto su cui non si sono fate ipotesi e quindi ha valore generale, ciò
+  che si asserisce su di esso può essere generalizzato. Queste proprietà
+  operazionali sono formulazioni esplicite dell'uso deduttivo della nozione di
+  oggetto generale (o arbitrario).
+
+  % Ora vale la pena accennare sul fatto che nelle proprietà
+  % operazionali, a differenza dei principi di particolarizzazione e
+  % generalizzazione, non solo non deve occorrere l'istanza della
+  % variabile con cui si fa la sostituzione in maniera libera, \emph{ma
+  % non deve affatto occorrere}; in maniera più drastica si è più
+  % sicuri.
+
+  Ora, la terza proprietà operazionale ($\exists$A), che dice che se fa una
+  formula $\phi$ quantificata esistenzialmente insieme a $\Gamma$ segue $\Delta$,
+  allora da un esempio qualunque di tale formula $\phi [\stackrel{x}{_{z}}]$ e $\Gamma$
+  segue $\Delta$. Anche qui c'è un passaggio banale che rispecchia la
+  generalizzazione dell'esistenziale, ovvero il passaggio da destra a sinistra.
+  Il caso non banale è quello da destra a sinistra, dove però si mette la condizione
+  apposita, e si noti però che questa volta l'esistenziale va nell'antecedente
+  della conseguenza. Ora, si supponga che da $\phi [\stackrel{x}{_{z}}]$ si
+  ottiene almeno una delle formule in $\Delta$; si deve dimostrare che, da
+  $\exists x \phi$, che è più debole, insieme a $\Gamma$, si ottiene comunque $\Delta$.
+  Si deve cioè far vedere che non serve che sia $\phi [\stackrel{x}{_{z}}]$, ma che
+  basta che ci sia un $\phi$ (accanto a $\Gamma$) per ottenere $\Delta$, e ciò è
+  possibile perché $z$ ha valore di generalità. Se nella quarta proprietà ($\exists$C)
+  lo scolio era che si doveva ottenere una quantificazione esistenziale a
+  partire da un esempio (problema la cui soluzione è si è data ripetendo la formula
+  quantificata nel conseguente), qua, perché il quantificatore esistenziale è
+  nell'antecedente, non si pone quel problema. Non si sta dicendo che se una
+  cosa è quantificata esistenzialmente allora segue un esempio qualunque, ma si sta
+  dicendo che se da un esempio generale segue una cosa, allora tale cosa segue
+  anche dalla quantificazione esistenziale. Purché ci sia una $z$ che c'è la proprietà
+  lì, si ottiene $\Delta$; ora, poiché $z$ è un oggetto generale o arbitrario, ha
+  le stesse proprietà che ha l'oggetto cui esistenza è sancita dal quantificatore
+  esistenziale (proprietà che esso non specifica, come visto), e quindi è valida l'inferenza
+  di $\Delta$ dalla formula quantificata esistenzialmente.
+
+  \subsection{Passo indietro}
+
+  Ora consideriamo il problema della decisione in maniera informale (prescindiamo
+  cioè di quella che è la struttura deduttiva del sistema formale in cui ci si prendono
+  certe regole come assiomi e certe regole di derivazione da cui si fanno teoremi);
+  si tratta di considerare le formule in rapporto alla loro interpretazione in modo
+  indipendente della struttura sintattica. Notevolmente i risultati fondamentali
+  --- problema della decisione e teoria dei modelli --- sono stati acquisiti
+  precisamente attraverso questo tipo di ragionamenti. Già nella logica dell'Ottocento
+  i cosiddetti \bsq{\emph{algebristi della logica}} (Boole, De Morgan, Pierce,
+  Schröder), non facendo riferimento alla formalizzazione freghiana (che pure non
+  trascurano), bensì attraverso assiomi che hanno il carattere di \emph{equazioni},
+  simboli che rappresentano operazioni logiche (questa è proprio l'idea di fondo
+  dell'algebra della logica), hanno ottenuto certi risultati importanti agli
+  scopi dei nostri problemi. Cerchiamo di concretizzare. Prendiamo formule
+  chiuse e poniamo delle \emph{equivalenze}: se $\phi$ è \emph{valida}, allora
+  $\lnot \phi$ è \emph{insoddisfacibile}; ugualmente, se $\phi$ \emph{non è
+  valida} è \emph{insoddisfacibile} e $\lnot \phi$ è \emph{valida}. Date queste nozioni
+  basilari, il problema che ci poniamo, anzi, il problema centrale della logica, è
+  quello del \emph{rapporto tra validità e dimostrabilità}, tra soddisfacibilità (nozione
+  semantica) e coerenza (nozione sintattica); il loro legame porta direttamente
+  al problema della completezza semantica. Mettendo tra parentesi, per ora, la questione
+  di questi problemi, ci dobbiamo limitare a considerare la soddisfacibilità e
+  la validità in quanto tale, vale a dire, a prescindere della coerenza
+  sintattica e la decidibilità, e ci limitiamo a dare una certa \emph{standardizzazione}
+  del linguaggio formale che ci permetta scrivere formule.
+
+  Come i nostri connettivi prenderemo la negazione ($\lnot$), la congiunzione ($\land$),
+  la disgiunzione ($\lor$), i quantificatori ($\fall$, $\exists$) e l'identità ($=$),
+  che in realtà non è un connettivo. Come passo ulteriore forniamo una forma
+  standard a cui si possano ricondurre tutte le formule, in modo da classificarne
+  un numero infinito mediante le consuete clausole induttive. Ad esempio, come standard
+  delle formule si può pensare di voler applicare la negazione al punto più interno
+  della formula possibile, a formule atomiche, e per far ciò si devono utilizzare
+  certe regole che riguardano, da un lato, il rapporto tra la negazione e la congiunzione
+  e la disgiunzione; dall'altro, quello tra la negazione e la quantificazione.
+  Si tratta, naturalmente delle leggi di De Morgan (le regole erano già note, come
+  ci si può aspettare, ma è stato lui il primo a formularle esplicitamente).
+  Vediamo le seguenti equivalenze:
+
+  \begin{enumerate}
+    \item $\lnot (\phi \land \psi) \equiv \lnot \phi \lor \lnot \psi$.
+
+    \item \emph{Duale}. $\lnot (\phi \lor \psi) \equiv \lnot \phi \land \lnot \psi$.
+
+    \item $\lnot \fall x \phi \equiv \exists x \lnot \phi$.
+
+    \item \emph{Duale}. $\lnot \exists x \phi \equiv \fall x \lnot \phi$\footnotemark.
+  \end{enumerate}
+  %
+  \footnotetext{È opportuno tener presente la trattazione formale aggiornata. Avendo
+  una formula $\phi$ che contiene le lettere $q_{1}, \dots, q_{n}$, la \emph{duale}
+  di $\phi$ si definisce come \blockquote[{\autocite[65]{marlettiArgomentiDiLogica2016}}]{il risultato del rimpiazzamento in una formula $\phi[q_{1}, \dots, q_{n}]$ in forma ridotta del connettivo $\land$ con $\lor$, di $\lor$ con $\land$ e, per $1 \leqslant k \leqslant n$, della lettera enunciativa $q_{k}$ con $\lnot q_{k}$}.
+  In questo senso, la duale della formula $p \land q$ è $\lnot p \lor \lnot q$,
+  e resta ovvio (secondo la legge di De Morgan) che una formula è equivalente
+  alla negazione della sua duale (anche questo passo proviene direttamente da AI-$3
+  35$, p. 49).}
+  %
+  Esse permettono di far passare la negazione all'interno della formula (e ovviamente
+  viceversa). E tuttavia, una forma standard richiede un passo in più:
+  \begin{enumerate}
+    \item[5. ] $\exists x \phi \lor \psi \equiv \exists x (\phi \lor \psi)$.
+
+    \item[6. ] $\exists x \phi \land \psi \equiv \exists x (\phi \land \psi )$.
+
+    \item[7. ] $\fall x \phi \lor \psi \equiv \fall x (\phi \lor \psi )$.
+
+    \item[8. ] $\fall x \phi \land \psi \equiv \fall x ( \phi \land \psi)$.
+  \end{enumerate}
+  Si ha, dunque, una quantificazione che agisce su una formula e poi l'applicazione
+  di un connettivo: queste equivalenze fanno sì che il quantificatore agisca su
+  quel connettivo tirando fuori di un livello il quantificatore.
+
+  Ma cosa si può fare con queste equivalenze? In primo luogo, mandando dentro la
+  negazione, si ottiene quella che si chiama \emph{forma normale di negazione}, ma
+  è con quelle che riguardano i quantificatori che si può fare di più ottenendo la
+  cosiddetta \emph{forma normale prenessa}: una formula nella quale tutti i quantificatori
+  precedono tutti i connettivi, risultato dell'applicazione iterativa delle
+  equivalenze. Si finisce con un (prefisso) quantificazionale che si applica alla
+  \emph{matrice}. La struttura dello standard si compone dunque di questo prefisso,
+  e la forma della matrice è la sottoformula non quantificata ma composta da
+  connettivi fino alle formule atomiche, spesso messa in \emph{forma normale
+  congiuntiva/disgiuntiva}. Tutto ciò è quindi il risultato dell'applicazione di equivalenze
+  di De Morgan e distributive. La forma prenessa fornisce la struttura chiara
+  della formula, la natura degli operatori sulle variabili (i quantificatori) applicati
+  a una sottoformula che è puramente proposizionale.
+
+  Dato che, ovviamente, valgono le equivalenze, abbiamo il primo risultato: \emph{data
+  una qualunque formula predicativa, esiste una formula in forma normale prenessa
+  che è logicamente equivalente ad essa}. In altre parole, sia la formula
+  originale che quella in forma normale prenessa \emph{hanno gli stessi modelli} perché
+  tutti i passaggi di trasformazione sono equivalenze, e il tutto funziona come
+  una catena di equazioni. Da notare, inoltre, che la forma normale prenessa generalmente
+  non è unica, dato che può variare l'ordine dei passaggi (e se si volesse scrivere
+  un programma algoritmico, l'ordine dei passaggi andrebbe determinato dando
+  regole di precedenza tra le variabili). In generale, il quantificatore è sotto l'azione
+  di un altro quantificatore nella formula originaria, e la stessa
+  subordinazione deve rimanere anche nella forma prenessa (si parla, in termini
+  tecnici, di \emph{ambito}); le equivalenze garantiscono questo ordine (anche se
+  in certi casi è un ordine superfluo). E questa va oltre il mero scopo della standardizzazione,
+  permettendo di gerarchizzare le teorie a seconda della loro complessità
+  attraverso la natura dei loro prefissi quantificazionali, e ciò si vede ad esempio
+  quando si classificano le formule dell'aritmetica. In generale, se si hanno certe
+  \emph{alternanze} di quantificatori la formula è complessa mentre se si ha un
+  solo tipo di essi è più basilare.
+  % Chiusura universale diversa da quella esistenziale.
+\end{document}

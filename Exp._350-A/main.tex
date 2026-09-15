@@ -1,0 +1,66 @@
+%Document Properties
+\documentclass[a5paper, 12pt, twoside]{extarticle}
+\title{}
+\date{}
+\author{Jacobo del Rio Molano}
+\usepackage{preamble}
+
+% Command to add a comma before "cit.,".
+\renewcommand{\mkcitation}[1]{#1}
+\newenvironment*{smallquote}{\quote\smaller}{\endquote}
+\SetBlockEnvironment{smallquote}
+\AtBeginEnvironment{quote}{\smaller}
+
+% \makeindex[title=Indice dei nomi]
+
+\begin{document}
+  \blankpage
+
+  \begin{titlepage}
+    \centering
+    \vspace{2.5cm}
+    {\Huge\selectfont BOZZE PER TESI} \\
+    \vspace{0.4cm}
+    {\large\itshape Anno accademico 2026-2027} \\ % A classic subtitle
+    \vspace{1.5cm}
+    \vspace{0.3cm}
+    {\huge Jacobo del Río Molano} \\
+    \vfill
+    \vfill
+    {\scalebox{12}{$\aleph$}} \\
+    \vfill
+    \vfill
+    \vspace{0.2cm}
+    {\Large EX-CCCL-A} % 2026 in Roman Numerals
+  \end{titlepage}
+
+  % \section*{Introduzione}
+  % \addcontentsline{toc}{section}{Introduzione}
+
+  \section{Pietro Ramo}
+
+  \subfile{./Subsections/§1.tex}
+
+  \printbibliography
+  [ keyword={primary}, title={Bibliografia primaria}, heading=bibintoc ]
+  \printbibliography
+  [ keyword={secondary}, title={Bibliografia critica}, heading=bibintoc ]
+
+  \clearpage
+  % Temporarily change the page style for the Index
+  % \newgeometry{bottom=3cm} % Set the desired bottom margin (e.g., 5cm)
+  % \phantomsection
+  % \addcontentsline{toc}{section}{Indice dei nomi}
+  % \printindex
+  % \clearpage
+  % \restoregeometry
+
+  \section*{Contenuti}
+  \tableofcontents
+
+  \printbibliography
+\end{document}
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: t
+%%% End:
