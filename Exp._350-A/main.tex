@@ -14,37 +14,57 @@
 % \makeindex[title=Indice dei nomi]
 
 \begin{document}
-  \blankpage
+  \onehalfspacing \blankpage \blankpage
 
   \begin{titlepage}
+    \begin{tikzpicture}[remember picture, overlay]
+      % Outer rule
+      \draw[line width=0.7pt]
+        ([xshift=15mm,yshift=-15mm]current page.north west) rectangle ([xshift=-15mm,yshift=15mm]current page.south east);
+
+      % Decorative "thread"
+      \draw[line width=0.35pt, dash pattern=on 1pt off 2pt]
+        ([xshift=17mm,yshift=-17mm]current page.north west) rectangle ([xshift=-17mm,yshift=17mm]current page.south east);
+
+      % Inner rule
+      \draw[line width=0.35pt]
+        ([xshift=19mm,yshift=-19mm]current page.north west) rectangle ([xshift=-19mm,yshift=19mm]current page.south east);
+    \end{tikzpicture}
+
     \centering
+
     \vspace{2.5cm}
+
     {\Huge\selectfont BOZZE PER TESI} \\
+
     \vspace{0.4cm}
-    {\large\itshape Anno accademico 2026-2027} \\ % A classic subtitle
+
+    {\large\itshape Anno accademico 2026-2027} \\
+
     \vspace{1.5cm}
-    \vspace{0.3cm}
+
     {\huge Jacobo del Río Molano} \\
+
     \vfill
     \vfill
+
     {\scalebox{12}{$\aleph$}} \\
+
     \vfill
     \vfill
-    \vspace{0.2cm}
-    {\Large EX-CCCL-A} % 2026 in Roman Numerals
   \end{titlepage}
 
   % \section*{Introduzione}
   % \addcontentsline{toc}{section}{Introduzione}
 
-  \section{Pietro Ramo}
+  \section{Peter Ramus}
 
   \subfile{./Subsections/§1.tex}
 
   \printbibliography
-  [ keyword={primary}, title={Bibliografia primaria}, heading=bibintoc ]
+  [ keyword={primary}, title={Primary Sources}, heading=bibintoc ]
   \printbibliography
-  [ keyword={secondary}, title={Bibliografia critica}, heading=bibintoc ]
+  [ keyword={secondary}, title={Critical Bibliography}, heading=bibintoc ]
 
   \clearpage
   % Temporarily change the page style for the Index
@@ -55,7 +75,7 @@
   % \clearpage
   % \restoregeometry
 
-  \section*{Contenuti}
+  \section*{Contents}
   \tableofcontents
 
   \printbibliography

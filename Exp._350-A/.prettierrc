@@ -2,7 +2,7 @@
   "plugins": [
     "/home/jacobodelrio/.npm-global/lib/node_modules/prettier-plugin-latex/dist/prettier-plugin-latex.js"
   ],
-  "printWidth": 80,
+  "printWidth": 70,
   "proseWrap": "always",
   "tabWidth": 2,
   "useTabs": false,
