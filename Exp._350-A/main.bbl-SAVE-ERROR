@@ -1,0 +1,160 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global}
+    \entry{Aristotle1993}{book}{}
+      \name{author}{1}{}{%
+        {{hash=798a01f212a8e620a6940400717a56d9}{%
+           family={Aristotle},
+           familyi={A\bibinitperiod}}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=d2ef488cd398c77c967f437190dabbcd}{%
+           family={Barnes},
+           familyi={B\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Oxford}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{798a01f212a8e620a6940400717a56d9}
+      \strng{fullhash}{798a01f212a8e620a6940400717a56d9}
+      \strng{bibnamehash}{798a01f212a8e620a6940400717a56d9}
+      \strng{authorbibnamehash}{798a01f212a8e620a6940400717a56d9}
+      \strng{authornamehash}{798a01f212a8e620a6940400717a56d9}
+      \strng{authorfullhash}{798a01f212a8e620a6940400717a56d9}
+      \strng{editorbibnamehash}{d2ef488cd398c77c967f437190dabbcd}
+      \strng{editornamehash}{d2ef488cd398c77c967f437190dabbcd}
+      \strng{editorfullhash}{d2ef488cd398c77c967f437190dabbcd}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{title}{Posterior Analytics}
+      \field{year}{1993}
+      \keyw{primary}
+    \endentry
+    \entry{Boehner1952}{book}{}
+      \name{author}{1}{}{%
+        {{hash=612b4f09253abde07964e11dfa2af649}{%
+           family={Boehner},
+           familyi={B\bibinitperiod},
+           given={Philotheus},
+           giveni={P\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Manchester}%
+      }
+      \list{publisher}{1}{%
+        {Manchester University Press}%
+      }
+      \strng{namehash}{612b4f09253abde07964e11dfa2af649}
+      \strng{fullhash}{612b4f09253abde07964e11dfa2af649}
+      \strng{bibnamehash}{612b4f09253abde07964e11dfa2af649}
+      \strng{authorbibnamehash}{612b4f09253abde07964e11dfa2af649}
+      \strng{authornamehash}{612b4f09253abde07964e11dfa2af649}
+      \strng{authorfullhash}{612b4f09253abde07964e11dfa2af649}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{title}{Medieval Logic. An Outline of Its Development from 1250 to c. 1400}
+      \field{year}{1952}
+      \keyw{secondary}
+    \endentry
+    \entry{OfSpain2014}{book}{}
+      \name{author}{1}{}{%
+        {{hash=e936ff15e561df010f5648fb39618881}{%
+           family={Spain},
+           familyi={S\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           prefix={of},
+           prefixi={o\bibinitperiod}}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=a916dcdf88d9821058399f3625d70e65}{%
+           family={Copenhaver},
+           familyi={C\bibinitperiod},
+           given={Brian\bibnamedelima P.},
+           giveni={B\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Oxford}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{e936ff15e561df010f5648fb39618881}
+      \strng{fullhash}{e936ff15e561df010f5648fb39618881}
+      \strng{bibnamehash}{e936ff15e561df010f5648fb39618881}
+      \strng{authorbibnamehash}{e936ff15e561df010f5648fb39618881}
+      \strng{authornamehash}{e936ff15e561df010f5648fb39618881}
+      \strng{authorfullhash}{e936ff15e561df010f5648fb39618881}
+      \strng{editorbibnamehash}{a916dcdf88d9821058399f3625d70e65}
+      \strng{editornamehash}{a916dcdf88d9821058399f3625d70e65}
+      \strng{editorfullhash}{a916dcdf88d9821058399f3625d70e65}
+      \field{sortinit}{o}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{title}{Summaries of Logic}
+      \field{year}{2014}
+    \endentry
+    \entry{Ong1958}{book}{}
+      \name{author}{1}{}{%
+        {{hash=bb66936c59a840435debdd7554183991}{%
+           family={Ong},
+           familyi={O\bibinitperiod},
+           given={Walter\bibnamedelima J.},
+           giveni={W\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge MA}%
+      }
+      \list{publisher}{1}{%
+        {Harvard University Press}%
+      }
+      \strng{namehash}{bb66936c59a840435debdd7554183991}
+      \strng{fullhash}{bb66936c59a840435debdd7554183991}
+      \strng{bibnamehash}{bb66936c59a840435debdd7554183991}
+      \strng{authorbibnamehash}{bb66936c59a840435debdd7554183991}
+      \strng{authornamehash}{bb66936c59a840435debdd7554183991}
+      \strng{authorfullhash}{bb66936c59a840435debdd7554183991}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{title}{Ramus. Method, and the Decay of Dialogue}
+      \field{year}{1958}
+      \keyw{secondary}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
