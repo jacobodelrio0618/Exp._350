@@ -1,0 +1,1028 @@
+\documentclass[10pt, a5paper]{article}
+\usepackage[margin=1.5cm]{geometry}
+\usepackage[autostyle]{csquotes}
+\usepackage{amsmath, amssymb}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{needspace}
+\usepackage{etoolbox}
+\usepackage{environ}
+
+\def\bsq#1{ \lq{#1}\rq}
+
+\NewEnviron{bsqenv}{%
+\bsq{\BODY}%
+}
+
+\NewEnviron{bqenv}[1][]{%
+\blockquote[#1]{\BODY}%
+}
+
+\NewEnviron{textqenv}{%
+\textquote{\BODY}%
+}
+
+% Environment for footnotes
+\NewEnviron{ftnenv}{%
+\unskip\footnote{\BODY}%
+}
+
+\newbool{firstsection}
+\booltrue{firstsection}
+
+\pretocmd{\section}{%
+\ifbool{firstsection} {\boolfalse{firstsection}} {\clearpage\thispagestyle{empty}}%
+}{}{}
+
+\pagestyle{headings}
+
+\title{%
+Appunti \\%
+\vspace{1\baselineskip}%
+\small{\texttt{%
+19-11-2026 %
+Exp.\,350-A \\%
+NCC\,1644-A %
+\textit{Leveller} %
+}}}
+\date{}
+
+\begin{document}
+  \maketitle
+
+  \section{Critiche a Ramo}
+
+  \subsection{Gouveia}
+
+  \begin{enumerate}
+    \item Aristotle's dialectic (Gouveia): that part of the art of
+      discoursing which \emph{provides us with the arguments} with which
+      we can dispute either side of a question with a certain probability.
+
+      \begin{enumerate}
+        \item In this description of dialectic he does not allow explicit
+          place for the \emph{probable proposition} and the \emph{probable
+          argumentation}. Like Ramus, he gives evidence to the tendency
+          to view dialectic as though it dealt exclusively with \emph{classification
+          of concepts (arguments)}... Ma poi implicitamente si contraddice,
+          parlando di \emph{prova dialettica}.
+      \end{enumerate}
+
+    \item Dialectic is related to nature, but it makes no sense to
+      speak of a natural dialectic, since dialectic refers to conscious
+      or cultivated exactitude in discourse, and there can be no
+      cultivated exactitude without art\footnote{Scienza è insegnare, e
+      insegnare è arte.}.
+
+    \item The question of truth or falsehood is one which arises in the
+      statement o proposition not in single concepts lifted out of propositions,
+      and that Ramus' assertion that the only species are individuals represents
+      an absolute nadir in the history of logic.
+
+    \item ...Castigating the crudity of Ramus' equation of analysis with
+      unweaving, Gouveia presents a detailed explanation of Aristotle's
+      classification of syllogisms by mood and figure which is at the
+      same time a critique of Ramus' pretended new classification.
+      Induction is not at all reducible to syllogism, as Ramus says it is.
+
+    \item Neither can real scientific demonstration be found in an \emph{art
+      of discourse} which is not concerned with certainties --- this
+      rules out dialectic, which deals with opinion and probabilities.
+
+    \item Ramus had reduced all science to definition and division,
+      but Gouveia finds his notions of definition both primitive and
+      awry. Aristotle had said that definitions were arrived at by studying
+      the various things which can be said about a genus, and
+      thereupon by attempting divisions in terms of differences. Ramus thinks
+      he can pull a definition out of the springs of invention.
+
+    \item \label{LIS:RAMUSMETH} Ramist method owes much to Gouveia --- perhaps
+      its very existence --- for it is Gouveia who first discovers in the
+      confusing of Ramus' remarks on second judgement connections with
+      the \emph{order in teaching the arts} which the Greeks call method
+      \footnote{order in teaching the arts = order in teaching the
+      teaching.}.
+
+    \item The great controversy has always been over whether an \emph{art
+      or teaching takes} its origin from singular abstract forms as
+      from causes, or from the real things it is concerned with...
+
+    \item Gouveia concludes his defense of Aristotle with an explanation
+      of the general nature of metaphysics and of its development by Aristotle...
+      Metaphysics, on the other hand, treats of all first principles
+      of everything, material and immaterial, including the first
+      principles on which the principles od the other parts of
+      philosophy are based.
+  \end{enumerate}
+
+  \subsection{Charpentier}
+  \begin{enumerate}
+    \item He criticizes Ramus for being unaware of what Aristotle means
+      by dialectic --- a logical procedure which is proper to discussion
+      or debate, not to scientific reasoning, and which thus is concerned
+      with what is probable, not what is necessarily so. Not only Aristotle,
+      but Plato gives a special treatment to this kind of reasoning.
+      \begin{enumerate}
+        \item Of course Ramus does not find in Aristotle a general and universal
+          logic which applies en bloc to everything from mathematics to
+          parliamentary debate. Aristotle's works are based on an
+          acknowledgement that there is no such monolithic logic.
+      \end{enumerate}
+
+    \item Criticizes Ramus' definition of rhetoric by analogy with
+      medicine.
+
+    \item Taunts Ramus that his division of dialectic into invention and
+      disposition leaves him uncertain as to what to do with method,
+      for which Ramus now follows Cicero and Quintilian and now
+      departs from them.
+
+    \item Ramus' insistence that that there is only one method of
+      teching is unacceptable even to Ramus' own sympathizers, such as
+      Jean de Bomont, who held three methods of teching.
+
+    \item Of the common principles of both Arithmetic and geometry,
+      derived from a higher science in Aristotle, Ramus simply assumes that
+      this higher science what he means by his own dialectic or logic,
+      whereas actually the general principles of all knowledge are
+      treated in there different ways respectively by metaphysics, dialectic,
+      and analytic. These are only three aspects which reason can distinguish
+      in one common art...
+
+    \item Charpentier's remarks are rather cursory here and are aimed against
+      a pure logical formalism which does not concern itself with the metaphysical
+      implications of predication. He gives, at best, only equivocal
+      evidence of thinking in terms of a philosophy of existence such
+      as the twentieth century has discovered in Thomas. Nevertheless,
+      a pure formalism seemed to Charpentier particularly ill-sorted
+      with professed interest in a real activity such as classroom
+      exercise.
+
+    \item Despite his violent attack on the Ramist dialectic as a whole,
+      Charpentier is seen to agree with Ramus on a good many
+      significant points.
+
+      \begin{enumerate}
+        \item An art is not properly a skill, but rather an
+          explanation --- in short, \emph{art and teaching are
+          identified}.
+
+        \item Art is founded on nature in the sense that at least some of
+          the results achieved by art can be achieved without art --- which
+          does not mean without acquired skill but without \emph{taught}
+          skill. Art, or teaching, is a matter of precepts. \emph{Exercise},
+          of course, follows both art and nature.
+      \end{enumerate}
+
+    \item He is sure that \emph{argumentation} in terms of
+      probabilities ahould be treated somehow separately from rigorous
+      scientific proof, and he associates probabilities with dialectic and
+      rigorous scientific logic with analytic, a loosening up or
+      taking apart: unweaving...
+
+    \item Charpentier only points out the difficulty which Ramus has encountered
+      regarding the question which generations of scholasticism had now
+      kindled to white heat, the problem of method, and that specifically
+      as it affects teaching.
+  \end{enumerate}
+
+  \subsection{The Final Dialectic}
+  \begin{enumerate}
+    \item In 1555, Ramus followed Gouveia's and Charpentier's not-too-well-meant
+      advice and dropped the trappings of nature and exercise. In his French
+      \textit{Dialectic}, he produced his first unencumbered art of dialectic...
+
+      \begin{enumerate}
+        \item \textit{Invention}. The part of dialectic concerned with finding
+          arguments; an argument is that which is ordered to arguing
+          something, and such arguments consist of individual species taken
+          separately and in themselves.... Reminiscent of the topics or
+          loci, but treated somewhat like the categories by being
+          ranged in serried classes.
+
+        \item \textit{Judgement/Disposition}.
+          \begin{enumerate}
+            \item Gone entirely is the third judgement, which was
+              supposed to be the only true dialectic!
+
+            \item Gone is all talk about definition and division which dominated
+              much of the discussion --- this has been relegated to the
+              classificatory apparatus of the first part of dialectic.
+
+            \item The other two 1543 divisions of judgement, first
+              judgement or syllogism, and the second judgement, or a
+              kind of embrionic method, are not repudiated so much as superseded.
+
+            \item \textit{Pre 1572}. They are thrown together in the new
+              second part of judgement called \emph{judgement of
+              syllogism and of method}, which is paired with an entirely
+              new first part of judgement called \emph{judgement of
+              enunciation}.
+
+            \item \textit{1572}. These two parts are revamped into \emph{dianoetic}
+              and \emph{axiomatic} judgement respectively.
+          \end{enumerate}
+      \end{enumerate}
+  \end{enumerate}
+
+  \needspace{2\baselineskip}
+  \section{Method}
+
+  Parlerà del giudizio assiomatico, del \emph{metodo}:
+
+  \subsection{History of Method}
+
+  \begin{enumerate}
+    \item ...But in the university and intellectual Milieu especially, theorizing
+      about orderly procedure tended to focus on \emph{orderly
+      procedure within the mind}, or, more significantly, on \emph{orderly
+      procedure in discourse}... It is only at the term of a long evolutionary
+      process that general attention focuses on a routine of efficiency
+      itself instead of a routine of thinking or discoursing \emph{about}
+      a routine of efficiency.
+
+    \item \textit{Methodia} to the Greeks had meant craft or wiliness
+      in a personalist rather than a technological setting, referring particularly
+      to skill in collecting taxes or debts.
+
+    \item \textit{Methodus}. A following after or pursuit, had come to
+      mean the pursuit of knowledge or an investigation, or the mode of
+      prosecuting such inquiry, with the emphasis on logical rather
+      than physical procedure --- meanings which are common in
+      Aristotle.
+
+    \item In the Socratic Tradition, this notion is fused with that of
+      dialogue or dialectical procedure. It is also associated with the
+      process of teaching, although not so stronglu as in the opening
+      of Peter of Spain's \textit{Summulae}, where, to the medieval mind,
+      \textit{methodus} means virtually a curriculum subject.
+
+    \item The term \textit{methodus} is particularly associated with
+      medicine. In ancient Greece, medicine had been the only activity
+      set up as rationalizaed technique, and its rationalization had been
+      coincident with its emergence as a curricular subject. It is on
+      the grounds of a practical activity forced into a frame and
+      designed to be communicable, not simply intelligible, that we
+      can encounter the real beginnings of the notion of \emph{method} in
+      the modern sense.
+
+      \begin{enumerate}
+        \item Since the medical tradition had a practical orientation,
+          it tended to generate the notion of a routine of efficiency
+          and to associate this notion with \textit{methodus}. Such
+          notions, however, were never clearly disengaged from others
+          concerned with analytic logical procedure and with discourse,
+          so that the medical tradition remained as much interested in the
+          proper way to approach and to talk about a problem as it was in
+          the proper way to cure a patient.
+      \end{enumerate}
+
+    \item Medicine was faced with real logical problems, and was shot
+      through with rhetoric, partly because it was not sure of itself and
+      spent much time justifying its own positions, but more
+      particularly because in the Hippocratic writing s and elsewhere
+      medical lore was preserved and studied in \emph{aphorisms} (Bacon's
+      interenst in method and his interest in aphorisms go together).
+
+    \item Aristotle had concentrated on how to arrange questions in a proper
+      series, and on the most basic of the many questions concerned
+      with method: How can one direct an investigation \emph{toward}
+      knowledge which one wants to secure when one has not yet caught
+      sight of the goal toward which the investigation is supposed to
+      be directed? Method is procedure here --- first and foremost,
+      intellectual or logical procedure.
+
+    \item \textit{Methodus}, which medieval writers encountered in Boethius'
+      translation of Aristotle's \textit{Topics}, came to mean, among other
+      things, a curriculum subject, because it signified [\dots] a short
+      cut to knowledge. It was also called \textit{ars} [\dots].
+
+    \item And although it is possible to discern some difference in focus
+      between the \textquote{method} on the one hand of the medieval
+      medical men and Averroists, who thought in terms of scientific knowledge,
+      and, on the other hand, of the humanist educators, who were concerned
+      with pedagogical efficiency, the men engaged in the
+      methodological disputes of Ramus' day were, by and large, unable to
+      establish this difference effectively.
+      \begin{enumerate}
+        \item Ramus himself is a classic example of a man who has the humanists'
+          pedagogical preoccupations and who constantly nurtures his
+          interest in method by forays into medical writers without
+          any apparent consciousness, that their focus tends to be different
+          from his.
+      \end{enumerate}
+
+    \item Modern interest in scientific method has its matrix in this mélée,
+      where pedagogical interests give method its first incredible
+      urgency. In the attacks on Ramus just reviewed, neither Gouveia
+      nor Charpentier feels called upon to explain why method was a
+      chief issue. It was simply taken for granted it was an all-important
+      point, something everybody was willing and anxious to debate [see
+      \autoref{LIS:RAMUSMETH}, p. \pageref{LIS:RAMUSMETH}].
+
+    \item This tremendous build-up of interest in method in the period just
+      preceding Descartes has never been adequately studied. It is a
+      movement much more extensive than Ramism, but the phenomena resulting
+      from it in Ramism alone show the utter inadequacy of the view which
+      regards interest in method as stemming from Bacon and Descartes.
+  \end{enumerate}
+
+  \subsection{Johannes Sturm}
+
+  \begin{enumerate}
+    \item Insofar as it gyrates around the term \textit{methodus}
+      itself, the interest in method which marks Ramus' age and which
+      will result a century or more later in Bacon's and Descartes' preoccupations
+      is generated not out of a logical or scientific context, but out
+      of rhetoric. The principal trail seems to lead back to Johann Sturm
+      to the Hellenic rhetorician Hermogenes [\dots], whose elementary
+      book on theme writing, put into Latin by Priscian had been a medieval
+      favorite.
+
+      \begin{enumerate}
+        \item These books have nothing explicit to say about \textit{methodus}
+          itself, but attach great importance to \textit{iudicum} as a
+          kind of discernment, good judgement, or prudence on which
+          the effective letter-writing depends. They are interesting because
+          they associate in theri titles the concept of \textit{methodus}
+          with language rather than with science or abstract thought, and
+          because they attest the growing currency of the notion.
+      \end{enumerate}
+
+    \item Of the three early proponents of logical or dialectical method,
+      Melanchthon, Sturm, and Ramus, Sturm, who had brought the
+      Agricolan topical logic to Paris, was the first to develop a consideration
+      of method in a logical dialectical manual. Sturm's interest in
+      method, which marks perhaps the starting point of the fascination
+      with methodology characteristic of our modern scientific world,
+      is the clear result of a collision between Rhenish humanist
+      rhetoric and Parisian scholasticism.
+
+      \begin{enumerate}
+        \item $[\dots]$ Here Sturm makes a distinction between art and method:
+          \textquote{An art is a collection of propositions and general observations looking to some useful end in life. But in this abundance and in setting up the various arts, a certain, short, and direct way, a kind of shortcut, has to be used, which is simple and clear and straightforward}\footnote{Fare
+          attenzione, perché mentre abbiamo uno schiacciamento in Ramo e
+          Gouveia fra arte, insegnare e metodo, qua in Sturm c'è una distinzione
+          netta.}.
+          \begin{enumerate}
+            \item Sturm distinguishes three ways of teaching (\textit{rationes
+              docendi}) which would seem to be the same as methods, although
+              he warily avoids too great commitment on this score: (1)
+              that of finding the art by proceeding from simple things
+              [\dots], called \textit{syntasis} [\dots]; (2) the reverse
+              procedure called \textit{analysis} [\dots]; and (3) division
+              of definitions into their parts, called \textit{diaresis}
+              [\dots]\footnote{Sturm cita Cicerone, Ermogene, Platone
+              e Socrate. La fonte della sua tripartizione è Galeno, ma
+              letto in chiave retorica, appunto, tramite Ermogene.}.
+
+            \item In chapter XVI, \textquote{The Difference between Method and the Notion of Demonstration},
+              Sturm includes references to Galen, but develops his own explanation
+              in a popular, diagrammatic fashion typical of the
+              Rhineland, home of printing and of the Renaissance topical
+              logics. The explanation focuses on one of the diagrams
+              simple enough to have enjoyed widespread currency even
+              in the primitive geometrization ton of logic during the
+              pre-Gutenberg ages: the Porphyrian tree.
+
+            \item But Sturm's delight in climbing up and down the Porphyrian
+              tree betrays an interest (if not a very perceptive one) in
+              the ascent (\textit{ascensus}) and descent (\textit{descensus})
+              and related processes which figure in the Ramist and other
+              literature having to do with the \textquote{structure}
+              of a science and with axiomatics and which are
+              derivative from Aristotle's \textit{Posterior Analytics}.
+
+            \item The kinship of Sturm's dialectic with that of Ramus is
+              apparent more in the fact that they feed on the same diagrammatic
+              conceptualizations and impulses than in any explicit doctrines.
+          \end{enumerate}
+      \end{enumerate}
+  \end{enumerate}
+
+  \subsection{Melanchthon}
+
+  \begin{enumerate}
+    \item Within a few years after the publication of book III of Sturm's
+      dialectic manual, other dialecticians, notably Ramus and Melanchthon,
+      felt obliged to introduce a section on method into their manuals,
+      too. Ramus' first mention of method as such in his pseudonymous 1546
+      edition of the \textit{Training in Dialectic} preceded
+      Melanchthon's by a year.
+
+    \item The \textit{Erotemata dialectices}, or \textit{Questions in
+      Dialectic}, tacks method onto the end of book I in a separate section
+      entitled \textquote{De methodo}. This associates method with the judicative
+      part of dialectic, as Ramus was to do, but quite ambiguously,
+      for the predicables and predicaments and definition and division
+      onto which method is tailed correspond to the arguments and
+      hence to invention in Ramus, if they correspond to anything there\footnote{Controllare
+      il passo cruciale di Melantone che viene dopo questo in cui c'è
+      sia un legame con Agricola, e l'identificazione metodo-arte-insegnamento.}.
+
+    \item Agricola's description had been concerned with the places or loci
+      themselves and with the orderly arrangement of items (\textit{argumenta})
+      within these places. Melanchthon is concerned with the orderly arrangement
+      of items which purportedly belong to the predicaments or categories,
+      for he tacks his treatment of method onto the book devoted to
+      these. But the Aristotelian notion of categories as boxes, all
+      but indistinguishable from Agricola's loci. Melanchthon operates with
+      his \textquote{method} in the same way as Agricola with the loci
+      --- in terms of local motion. Agricola is concerned with parking the
+      arguments in his receptacles and making them readily available,
+      Melanchthon with mustering them out. This is made clear by his association
+      of method with \textquote{use}. Method is what you do with the arguments
+      once you have got them out of the Agricolan places. Thus it is
+      that method is tacked on by Melanchthon with the predicables and
+      predicaments rather than with propositions and argumentation, which
+      it would seem to belong.
+
+    \item Method is taken over by the topical logics only to become subservient
+      to the same imagery which governs the notion of places themselves.
+      Nothing really new has been added. The same situation will be seen
+      to exist when Ramus treats method, too.
+
+    \item This a \textquote{habit} is assimilated to a science or an
+      art --- both of these mean for Melanchthon, as for may other postmedieval
+      men, nothing more abstruse than a curriculum subject --- which
+      is in turn assimilated to Agricola's topical apparatus.
+
+    \item Aristotle's question in the \textit{Posterior Analytics} do
+      not have to do exactly with single terms or \textquote{simple themes},
+      as Melanchthon's treatment of method does, but rather with demonstration.
+      This involves questions and proceeds by ratiocination from first
+      principles. Melanchthon never really gets around to presenting this
+      problem, for, although he starts by saying how method works when one
+      is treating a \textit{simplex vox, simplex vocabulum}, or \textit{una
+      res}, he apparently forgets to explain how it works when one is treating
+      something else --- such as propositions or syllogisms.
+  \end{enumerate}
+
+  \subsection{Johann Caesarius}
+
+  \begin{enumerate}
+    \item Caesarius states Aristotle's famous four questions as \textquote{What sort of thing it is, why it is, if it is, and what it is}.
+      He confronts the problem which Melanchthon's handling of the questions
+      was later to suggest: Do these questions, which seem to refer to simple
+      terms, not to propositions, bear also on the process of demonstration
+      itself, which proceeds by means of propositions as an axiomatic
+      process? Caesarius answers that the questions do bear on both simple
+      terms and on \textquote{questions} (\textit{quaestiones}), but
+      that in the latter case the first question is rather \textquote{whether the predicate id in the subject}
+      (\textit{an subiecto praedicatum insit}).
+
+    \item Ramus will develop his own \textquote{method} by bringing
+      together various loose ends in the post-Agricolan logical
+      tradition. Sturm's didactic reading of Galen and Melanchthon's topical
+      method will be fused with Caesarius three requirements for demonstration
+      and various other elements salvaged from Galen and other commentators
+      on Aristotle's demonstration theory. Demonstration and axiomatic
+      systems had come in for a great deal of attention in the great
+      age of scholastic logic\footnote{I passi seguenti sono cruciali. L'arte,
+      che è sostanzialmente equivalente alle materie curricolari viene
+      organizzata in questo fortissimo interesse per l'assiomatizzazione
+      in analogia con la geometria. L'acquisizione di Ramo è l'estensione
+      del metodo dall'arte a tutto il discorso --- \textquote{discorso}
+      filtrato da Agricola, naturalmente.}.
+  \end{enumerate}
+
+  \subsection{Aristotle}
+  \begin{enumerate}
+    \item[\dots] Thus, the search for causes --- that is, for the order
+      of nature --- involves all sorts of complicated psychological and
+      logical maneuvers, which are discussed by the priority
+      literature in great detail, long before the possibility of equally
+      complicated physical maneuvers (experimentation) have begun to interest
+      the human mind in any effective way\footnote{Qua ci starebbe una
+      bella analogia con le dimostrazioni costruttive e quelle non
+      costruttive: dimostrare non è uguale a spiegare, o a dare una
+      fondazione.}.
+
+    \item The Aristotelian axiomatics involves two series: a series of
+      syllogisms (in which the axioms proper occur), and a series of single
+      terms. It is not always easy to say which Aristotle or the
+      commentators are taking about, and sometimes they were not so sure
+      themselves, especially since the terms tended to be considered
+      not as simple terms but as predicates integrated into
+      enunciations and thereby into syllogisms. The working back from the
+      order of our knowledge to the order of nature is effected, or at
+      least discussed, largely by working on individual terms or concepts
+      themselves [\dots]. Further complication arises because there is
+      a loose resemblance between an axiom standing at the head of a
+      reasoning process and a genus standing at the head of a number
+      of species --- particularly if one is inclined, as were Ramus and
+      many of his contemporaries, to form concepts of the mental
+      processes themselves in terms of simple visual analogies. Aristotle
+      exploits this resemblance and sometimes confuses the reader with it.
+      Ramus will be completely taken by it, with significant results.
+
+    \item To some extent in Aristotle himself, and to a greater extent
+      in the commentaries, discovery of first principles tends to be assimilated
+      to the \textit{via inventionis} and thus to the topical
+      tradition and to dialogue as represented in dialectic, whereas demonstration
+      is the \textit{via iudicii}, in the sense of a check-up operation
+      verifying the results of invention, or testing by means of
+      syllogism (a notion which Ramus would exploit wildly) [\dots]. In
+      this tradition, when demonstration is regarded as a way of
+      discovering rather than of illuminating something, it is regularly
+      so regarded \emph{less in a scientific than in a didactic
+      framework}.
+
+    \item Must the discovery of the reason be always a haphazard process,
+      or is it possible to give it a conscious direction, to work out in
+      advance some sort of consciously directed \textquote{way through}
+      (\textit{methodus}) leading to the principles desired? Aristotle
+      thought that it was possible, taking the position that the fact to
+      be explained somehow or other must contain the principles or causes
+      which explained it, so that, in possessing the fact, the mind
+      possessed the principles also, in an obscure or imperfect fashion.
+
+    \item His discussion is involved, since the principles he is
+      looking for are both enunciations (formulations similar to what we
+      should today call \textquote{laws}) and definitions (single
+      terms broken down into their constituent elements). It is often
+      difficult to tell whether he is speaking of one or the other or
+      of both together.
+
+    \item In particular, the diagrammatic notions of ascent (\textit{ascensus})
+      and descent (\textit{descensus}) proved confusing, since they suggest
+      that the deduction by which one operates with general principles is
+      the exact opposite of the induction by which one \textquote{ascends}
+      to them --- which, of course, it is not. Moreover, the very same
+      process could be likened under one aspect to an ascent, and under
+      another to a descent, so that these two diametrically opposed
+      terms might be employed to designate exactly the same thing.
+
+    \item The problems of Aristotelian axiomatics were set within Aristotle's
+      still more inclusive view of scientific knowledge as having to do
+      with the universal [\dots]. In keeping with his general
+      orientation, Aristotle is not thinking primarily of universal \textquote{ideas}
+      or \textquote{things}, or even of universal concepts \textit{tout
+      court}, for he is implicitly excluding concepts in one of their
+      possible functions as subjects of enunciations.
+  \end{enumerate}
+
+  \subsection{Ramus}
+
+  \begin{enumerate}
+    \item \textit{Method in 1546}. \label{ITE:TWOMETHODS}
+      \begin{textqenv}
+        Method is the arrangement of many good arguments. It is
+        twofold, \emph{method of teaching} and \emph{method of
+        prudence}. Not that both kinds do not make use of prudence, but
+        rather that the latter has almost no training or art in it,
+        depending merely on man's natural judgement and prudence.
+      \end{textqenv}.
+      \begin{enumerate}
+        \item \textit{Method of teching}.
+          \begin{textqenv}
+            Arrangement of various things brought down from universal and
+            general principles to the underlying singular parts, by
+            which arrangement the whole matter can be more easily
+            taught and apprehended.
+          \end{textqenv}.
+          \begin{enumerate}
+            \item \textquote{In teaching the general and universal explanations precede, such as the definition and a kind of general summary};
+
+            \item \textquote{After which follows the special explanation by distribution of the parts};
+
+            \item \textquote{Last of all comes the definition of the singular parts and clarification by means of suitable examples}.
+          \end{enumerate}
+          \begin{textqenv}
+            Let us suppose that all these prescriptions are written out,
+            each on a separate little ticket, and all of these thoroughly
+            mixed in an urn, as for a game of \textit{blanque}. Now I
+            ask what part of dialectic would teach me how to put
+            together all these mixed-up precepts and to reduce them to
+            order. There is no need here of dialectical invention to discover
+            the precepts, for all have been found and all the parts
+            tested and judged. There is no need here of syllogism,
+            because what is true here is already understood. Therefore method
+            and a sure way of arrangement alone is required, and art (\textit{doctrina})
+            shows us the one simple method which locates the universal and
+            general things first, then the special and secondary
+            afterwards.
+          \end{textqenv}.
+      \end{enumerate}
+
+    \item \textit{Method of prudence}.
+      \begin{textqenv}
+        For, although the way and notion of disposition mentioned
+        above is most true and apt , nevertheless one must be
+        cautioned that there is not always place for what is best, and that
+        such clarity of disposition cannot always be maintained, since
+        frequently enough the audience is sluggish, the matter to be explained
+        disagreeable, the time not suitable, the place strange. Hence
+        it is advisable to employ prudence in invention and syllogism
+        when dealing with this difficulty, so as to see what is expedient.
+      \end{textqenv}.
+
+    \item This dialectic which terminates in \textquote{method} ends
+      where it began, in an approach to knowledge limited by what is implied
+      originally in the metaphor of the topics. The lottery operation
+      with the little tickets reminds us of Melanchthon's description
+      of method and of Agricola's description of the loci or places. Ramus
+      is occupied with the same \textquote{infinite variety} of things
+      and with cutting a road through the confusion in which they
+      exist. Although the metaphor shifts beneath him and he finds himself
+      steering a ship through the storm, Ramus persists here in
+      regarding the order in teaching, and through this, all
+      intellectual order, as reducible by rough analogy to some simple spatial
+      arrangement or rearrangement of intellectual atoms.
+
+    \item Ramus' shifts in his treatment of method after 1546 show in
+      fascinating detail the vulgarization of science and priority
+      theory as this is fitted to the procrustean bed of a dialectic
+      manual. In 1555, Ramus has reworked his notion of method in
+      terms of priority by nature (\textit{notiora natura, notiora simpliciter})
+      and priority in knowledge (\textit{notiora nobis}), identifying the
+      order in his method with the former:
+      \begin{textqenv}
+        Methode est disposition par laquelle entre plusieurs choses la premiere
+        de notice est dispose au premier lieu, la deuziesme au
+        deuzisme, la troiziesme au troiziesme, et ainsi consequemment
+      \end{textqenv}.
+
+    \item By 1569, in the final edition of the \textit{Dialectic} complete
+      with commentary, Ramus' method has become entirely laid over with
+      science and axiomatics theory:
+      \begin{textqenv}
+        Method is disposition by which, out of many homogeneous
+        enunciations, each known by means of a judgement proper to itself
+        [i.e. the way an axiom is known, without dependence on
+        syllogisms] or by the judgement of syllogism, that enunciation
+        is placed first which is first in absolute order of Knowledge, that
+        next which is next, and so on: and thus there is an unbroken progression
+        from universals to singulars. By this one and only way one
+        proceeds from antecedents entirely and absolutely known to the
+        declaration of unknown consequents. This the only method that Aristotle
+        teaches
+      \end{textqenv}. %
+      Instead of the separate \textquote{little tickets} containing definitions
+      and divisions, we have now enunciations, for these are the component
+      parts of syllogisms, with which axiomatic systems are concerned. Moreover,
+      instead of mere progression from the definition into its parts, thence
+      to their definitions and the parts of these definitions, down to
+      the ultimate \textquote{singulars}, we have here a progression
+      from \textquote{antecedents} to \textquote{consequents}. But,
+      interwoven with this, we have also the original progression from general
+      to special, \textquote{from universals to singulars}.
+
+    \item Under the impact of the axiomatic tradition, the \textquote{rules}
+      of grammar have become more like rules. Heretofore, they have been
+      definitions and divisions --- terms broken down into their essential
+      parts and other parts. Now they are thought of as cast in
+      propositions, from which they can be readily recast into real directives
+      --- although this recasting never occurs (except in some
+      isolated instances, such as the second and abortive part of rhetoric,
+      Ramist art contain few real directives, for these are apparently generated
+      in connection with \textquote{use}).
+
+    \item
+      \begin{textqenv}
+        Method is the intelligible order (\textit{dianoia}) of various
+        homogeneous axioms ranged one before the other according to
+        the clarity of their nature, whereby the agreement of all with one
+        another is judged and the whole committed to memory. As in the
+        axiom one considers truth and falsity
+        \begin{ftnenv}
+          Ora, se si intendono gli assiomi come i principi primi, come in
+          Aristotele, essi sono indubitabili e non ha senso chiedersi
+          se essi siano falsi; d'altro canto, altrove Ramo ha detto
+          che le \emph{specie} possono essere vere o false. Se il
+          campo della verità si estende quindi anche ai termini senza
+          che ci siano maggiori spiegazioni da parte di Ramo su cosa
+          intende esattamente, anche qua la tensione tra i luoghi e le asserzioni
+          potrebbe portare a pensare i primi luoghi-assiomi base come soggetti
+          di falsità. Vedi il passo sotto.
+        \end{ftnenv}, %
+        and in the syllogism consequence or lack of consequence, so in method
+        one sees to it that what is of itself clearer (\textit{per se
+        clarius}) precedes, and what is more obscure follows, and that
+        the order and confusion in everything is judged. Thus among homogeneous
+        axioms that is put first which is first in absolute signification
+        (\textit{absoluta notatione}), that second which is second,
+        that third which is third, and so on. Thus method proceeds
+        without interruption from universals to singulars.
+      \end{textqenv}. %
+
+    \item $[\dots]$ The new accent on \textquote{clarity} is
+      noteworthy in this pre-Cartesian age. The quest for clarity here reveals
+      its rhetorical, rather than logical, inspiration. It is a
+      compromise product, born of the attempt to amalgamate the topical
+      and the scientific traditions under the pressure of practical pedagogy.
+      Science theory had been interested in what was in itself better
+      known (\textit{per se notius}) rather than in what was of itself clearer
+      (\textit{per se clarius}), although the latter expression occurs sporadically
+      in late discussion of the priorities [\dots].
+
+    \item As he slips into the use of the term \textquote{clearer}, so Ramus
+      in this same final 1572 revision slips also into a new use of the
+      term \textit{axioma}, and employs it to designate any and all enunciations:
+      \begin{textqenv}
+        An axiom is the arrangement of an argument with another argument,
+        whereby something is judged to be or not to be. In Latin it is called
+        a thing enunciated, an enunciation, a thing pronounced, a
+        pronouncement, or an assertion
+        \begin{ftnenv}
+          Vedi il passo sotto per la trattazione esplicita di Ong del tema
+          dell'assiomatica in senso stoico e in senso \textquote{usuale}.
+        \end{ftnenv}.
+      \end{textqenv}.
+
+    \item Ramus' initial treatment of method in 1546 had distinguished
+      a method of teaching and a method of prudence [cfr.
+      \autoref{ITE:TWOMETHODS}, p. \pageref{ITE:TWOMETHODS}], a
+      distinction which is kept in the 1555 \textit{Dialectique}. By
+      1569, having wrestled with the axiomatics question and with such opponents
+      as Charpentier, Turnébe, and Schegk, Ramus shifts his ground. In place
+      of two methods, we find now only one, calle simply \textquote{method},
+      but divided into two separate uses: the one in the arts, and the other
+      in the poets, orators, and historians. However, the two \textquote{uses}
+      are in reality quite the same as the original two methods, and present
+      the same difficulties.
+
+    \item With this view goes Ramus' persuasion that poetry is
+      something definitely childish because its logic is spread thin, so
+      that it can be taught to those whose tender years make it impossible
+      for them to bear the impact of more \textquote{solid} logic. Theories
+      involving probable logics had allowed for poets, orators, historians
+      and others to work from premises acknowledged as less than certain,
+      and leading to only probable conclusions. Not admitting the existence
+      of anything less than certainty, Ramus has to explain how
+      auditors can be brought to an absolutely certain conclusion
+      unawares.
+
+    \item[\dots] This specialization in geometrical or mechanical imagery
+      throughout his explanation of method hints at perhaps the principal
+      reason why Ramus had eschewed the probable logics. In the simple
+      directional plotting on a plane surface which lies at the base
+      of all his organized thinking, they could not be represented.
+
+    \item[\dots] Here Ramus' insistence that the art of rhetoric is a
+      \textquote{separate thing from dialectic} seems to be more insistance
+      of the lady who doth protest too much. For the tropes, figures,
+      elocution and \textquote{action}, which together constitute the
+      whole of the Ramist rhetoric, are here totally assimilated by the
+      \textquote{method of prudence}, which forms part of Ramus'
+      dialectic, and a part betraying with particular recalcitrancy the
+      rhetorical bent of his dialectic.
+  \end{enumerate}
+
+  \subsection{Priority}
+
+  \begin{enumerate}
+    \item The opposition, Ramus announces, which Aristotle proposes here
+      between \textit{prius natura} and \textit{ad nos prius}, and
+      between \textit{notius natura} and \textit{nobis notius}, reduces
+      to the simple opposition between genus and species, which itself
+      is nothing more than the opposition between the universal and
+      singular. In the \textit{Categories}, Aristotle had mentioned five
+      priorities, explains Ramus [\dots], but the last four are really all
+      the same thing, so that all these priorities reduce to priority
+      of time and priority of nature [\dots]. The priority of time is,
+      of course, priority \textit{ad nos}, and thus we are back again to
+      the one opposition \textit{prius natura} --- \textit{ad nos
+      prius}.
+
+    \item We start from individuals, moving up one by one through
+      higher and higher species to the genus (Ramus has by this time more
+      or less abandoned his earlier assertion that individuals were \textquote{species},
+      although it has left a permanent mark on his thinking). Thus species
+      are always learned earlier in time than genera.
+
+    \item This sleight-of-hand reduction of all priority to the absolute
+      priority in nature itself will be the foundation of Ramist monomethodology.
+      Here Ramus has effected the reduction by an elaborate, if bogus,
+      description of a child's supposed reactions
+      \begin{ftnenv}
+        Fare, in generale, alla questione dell'educazione della prima infanzia
+        in età moderna, se c'è qualcosa che possa qua far salire le
+        antenne.
+      \end{ftnenv}.
+
+    \item $[\dots]$ Having delivered himself of this, Ramus makes
+      haste to attribute the same doctrine to Aristotle. This \textit{simpliste}
+      reduction is capital, because it shows a certain amount of psychology
+      and epistemology being sucked into the quicksand of \textquote{method},
+      where Locke was later to find it stogged. Had the architects of
+      the mind been all of the stature of Nicolas of Cusa, Pomponazzi,
+      or Zabarella, the kind of simplifications with which Locke works would
+      hardly have been possible.
+
+    \item Ramus is here hacking his way through the scholastic discussion
+      concerning demonstration which shows that a thing is so (\textit{demonstratio
+      quia}) and demonstration which shows why a thing is so, also called
+      demonstration from causes (\textit{demonstratio propter quid}). His
+      remarks are so incoherent that any convincing summary will misrepresent
+      them, but their tendency is clear. \textit{Demonstratio propter
+      quid} is, of course, the preferable kind of demonstration, and Ramus
+      is trying to say that, for all practical purposes, \textit{demonstratio
+      quia} can always be reduced to \textit{demonstratio propter quid},
+      or demonstration from causes --- in one way or another. Ramus is at
+      a loss to be very specific about what the ways could be [\dots].
+  \end{enumerate}
+
+  \subsection{Galen}
+
+  \begin{enumerate}
+    \item $[\dots]$ Galen's \textit{synthesis} is interpreted by Ramus
+      as referring to a movement from the singular to the most general,
+      and thus as coinciding with the induction or ascent by which Ramus
+      insists the arts are found. Galen, says Ramus, believes that
+      this \textquote{disposes} the arts, whereas Ramus himself has
+      already made it clear that it is rather analysis which disposes
+      them (provided it be understood in Ramus' way). Moreover, it is fantastic
+      to think that this movement of \textit{synthesis} could be
+      styled \textit{methodus} at all, for it is a movement from the
+      less known to the more known (according to Ramus, the more
+      general is always the more known) [\dots]. Ramus' understanding of
+      what Galen meant by synthesis is badly warped by his own way of reading
+      Galen as though the Hellenic physician were writing a commentary on
+      Ramist dialectic. Other commentators have understood Galen's
+      synthesis as applying to the descent from first principles to a
+      conclusion, and hence as movement quite opposite of what Ramus takes
+      it to be
+      \begin{ftnenv}
+        Cfr. i passi sopra e sotto, che parlano degli altri due metodi di
+        Galeno e la confusione che crea la lettura di Ramo.
+      \end{ftnenv}.
+
+    \item Ramus' notion of method is obviously closely connected with
+      the notion of structure. Galen, we are told, is badly confused here
+      and, like Aristotle, erects arts with faulty structure or \textit{commentum}
+      (a cognate of, and synonym for, \textit{commentitium}). What is
+      more, Ramus adds when he incorporates these remarks in revised form
+      form into the prelections of his 1569 \textit{Dialectic}, the method
+      by which the arts are discovered is not really method at all (which
+      belongs to the second part of dialectic) since discovery has all been
+      taken care of in the first part of dialectic, invention, for %
+      \begin{textqenv}
+        the art of discovering both the arts and absolutely all other things
+        whatsoever is the first part of logic.
+      \end{textqenv}. In exactly the reverse order from that in which they
+      are found, the arts are taught by descent from the general to
+      singulars, for Ramus belongs to the strictly amateur school of logicians
+      who picture induction and deduction as simply as reciprocal movements,
+      not as radically different kinds of psychological performances
+      irreducible from one to another.
+
+    \item From Aristotle's \textit{Posterior Analytics}, most likely with
+      the help of Renaissance works on axiomatics and even of schoolboy's
+      manuals such as Caesarius' \textit{Dialectic}, Ramus draws the
+      tree laws of method which the scholarly Schegk calls Ramus' \textquote{little ditty}
+      about the predicaments and which Bacon says were Ramus' forte.
+  \end{enumerate}
+
+  \subsection{Three Laws}
+
+  \begin{enumerate}
+    \item As they stand in Aristotle, the \textquote{laws} are three phrases
+      occurring in a complicated discussion concerning syllogistic demonstration.
+      What Ramus did was to lift the phrases out of their context, fix them
+      in his \textquote{little ditty}, as Schegk said, and weave them
+      first about the arts or curriculum subjects and then about all
+      discourse indiscriminately.
+
+    \item Ramus cannot make these Aristotelian laws of axiomatics --- and
+      a specialized kind of axiomatics at that --- apply to something that
+      is really not axiomatics at all, namely his arts. His \textquote{explanation}
+      of the laws is thus covered with layers of large and clumsy
+      patches as it appears in the successive revisions of the \textit{Remarks
+      on Aristotle} and the \textit{Dialectic}.
+
+    \item By 1569, his attempt to make the text of his \textit{Dialectic}
+      work like a concatenation of syllogisms has involved him in a specially
+      rigged terminology which protects him from refutation only by total
+      mystification. He speaks of
+      \begin{enumerate}
+        \item \textquote{the proposition of the definition of the thing defined}
+          and of
+
+        \item \textquote{the proposition of the property of the subject}
+      \end{enumerate}
+      a \textquote{proposition} being, in Ramus' own terminology, the
+      first premise of a syllogism.
+
+      Ramus thus succeeds in talking about the elements of his arts ---
+      definition and partition (or division) --- as though they were
+      parts of syllogisms, and he further suggests that the partitions of
+      the art flow from its definition as a kind of property. It is a
+      \textquote{property} of dialectic to be divided into invention and
+      judgement.
+
+    \item Aristotle's \textquote{law of homogeneity} had to do with
+      the description of an enunciation. Ramus transfers it to the description
+      of the whole of an art.
+      \begin{enumerate}
+        \item Aristotle had demanded that the predicate be referred to the
+          subject because of \emph{what} the subject is essentially ---
+          as \textquote{animal} is referred to man, not as \textquote{tall}
+          is referred to man.
+
+        \item Ramus jumps from this meaning of homogeneity to the statement
+          that the law of homogeneity means that inside any art,
+          \textquote{the precepts should be all of one and the same kind},
+          and that the arts should follow one another in such a way as
+          to have the more \textquote{general} arts first, logic
+          before mathematics, arithmetic before music (i.e. harmonics),
+          and so on
+          \begin{ftnenv}
+            Cioè, vuol dire che ogni arte ha un principio comune, una sorta
+            di albero, ecc., per classificare non solo le materie, ma tutto
+            ciò che ha a che fare col discorso, dalla retorica agli
+            studi delle arti!
+          \end{ftnenv}.
+      \end{enumerate}~%
+  \end{enumerate}
+
+  \subsection{Homogeneity and the Matter of an Art}
+
+  \begin{enumerate}
+    \item The disputes break out immediately after Ramus' death and
+      concern the way in which the elemental theorem of matter and
+      form is to be applied to a Ramist art. In the most famous of these
+      disputes, Johann Piscator maintains that arguments were the
+      matter of dialectic and disposition the form, whereas Temple maintained
+      with Ossat that it was the \textquote{precepts} (\textit{praecepta})
+      which constituted the matter, and method the form.
+
+    \item In this essentially spatial economy, \textquote{form} is mere
+      grouping of units, all of which are doomed to be pretty much
+      like one another. Disposition is the grouping of arguments, and
+      method the grouping of groups.
+
+    \item To talk about the \textquote{rules} is irrelevant, for the more
+      one looks for \textquote{rules} in the sense of directives ---
+      the sense which Ramus and Ramists consistently imply --- the
+      less one sees any. Except for the second half of rhetoric and for
+      grammar, Ramist arts consist almost entirely of definitions and
+      divisions of terms.
+
+    \item Without regard for what the units are, they are \textquote{disposed}
+      on a visual field and visually combined. Grammar is built up
+      from single letters into syllables (significantly, regarded ad
+      \emph{written} items, not as phonemes), thence into single words,
+      and thence into combinations of words, just as geometry is built
+      up from single points into lines, from lines into plains, and
+      from plains into solids.
+
+    \item The procedure of which Ramus here speaks is standard Renaissance
+      pedagogy. Of present interest, however, is Ramus' way of representing
+      the practice to himself: genesis is simply the reverse of
+      analysis. Whatever the excellence of the actual practice and of its
+      results, Ramus' abstract description of the process is again little
+      more than a spatial diagram
+      \begin{ftnenv}
+        Qua potrebbe esserci un'influenza dell'umanesimo italiano filtrata
+        naturalmente da Agricola. Raccolta di passi, diversi quaderni da
+        cui trarre esempi, tropi, luoghi, ecc.
+      \end{ftnenv}.
+  \end{enumerate}
+
+  \subsection{The Arts, Connected Discourse, and Statistics}
+
+  \begin{enumerate}
+    \item It has been seen that Ramus regards the setting up of an art in
+      its perfect \textquote{methodized} form as a kind of analysis. On
+      the other hand, all discourse is methodized. Does this mean that all
+      discourse is ideally reducible to a curriculum subject? Ramus' pedagogical
+      heritage, which here joins with its collateral descendant, the sermon
+      tradition, implies that it is: both proceed by definition and division.
+      Where, then, do the syllogisms fit which are also the product of
+      analysis? There is now way to answer such questions in the primitive
+      terms in which Ramus has cast up his accounts. Everything is
+      \textquote{arrangement}. There is no effective provision for
+      differences in kinds of discourse at all.
+
+    \item[\dots] But as a major historical incident, the notion cannot
+      possibly be written off, for, in the huge commentaries and
+      encyclopedias which it leads to, it is a source of whole philosophical
+      systems and a gateway opening into the modern world.
+  \end{enumerate}
+
+  \subsection{Experiment and Probability}
+
+  \begin{enumerate}
+    \item Indeed, while it gives lip service to induction, because it has
+      a tendency to raise the didactic charge on all sciences and to liquidate
+      all probable logics, Ramism freezes out experimentation and the
+      whole field of predeductive activity. This it does by assimilating
+      to a to a topical logic, and thereby silencing, the priorities discussion
+      which was a real seed bed of interest in an experimental method.
+
+    \item In its long-term effect, Ramism, with the topical logic which
+      it exploits, is favorable to the emergence of modern science, experiment
+      included, because of the way it loosens up the field of
+      knowledge in encouraging visualist approaches to this field. These
+      effects are quite unintentional, if exceedingly real, but they derive
+      from no penetrating insight on Ramus' part into the need for
+      observation and experiment as a condition of scientific progress.
+  \end{enumerate}
+
+  % TODO Il ruolo della proposizione nel metodo ramista.
+  % TODO Controllare la lettera dei fiorentini per la corte di Madrid,
+  % documenti diplomatici dell'epoca e cosa possono dire della
+  % retorica.
+  % TODO Ruolo dello spazio nella nozione di "species" della Parigi.
+\end{document}

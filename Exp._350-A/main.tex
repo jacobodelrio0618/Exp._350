@@ -1,88 +1,24 @@
-%Document Properties
 \documentclass[a5paper, 12pt, twoside]{extarticle}
-\title{}
-\date{}
+\title{From Formality to Forms \\ %
+\large{\textit{The \bsq{Obscuration of Axioms} and the Encyclopaedic Mentality}}}
+\date{\today}
 \author{Jacobo del Rio Molano}
 \usepackage{preamble}
 
-% Command to add a comma before "cit.,".
-\renewcommand{\mkcitation}[1]{#1}
-\newenvironment*{smallquote}{\quote\smaller}{\endquote}
-\SetBlockEnvironment{smallquote}
-\AtBeginEnvironment{quote}{\smaller}
-
-% \makeindex[title=Indice dei nomi]
-
 \begin{document}
-  \onehalfspacing \blankpage \blankpage
-
-  \begin{titlepage}
-    \begin{tikzpicture}[remember picture, overlay]
-      % Outer rule
-      \draw[line width=0.7pt]
-        ([xshift=15mm,yshift=-15mm]current page.north west) rectangle ([xshift=-15mm,yshift=15mm]current page.south east);
-
-      % Decorative "thread"
-      \draw[line width=0.35pt, dash pattern=on 1pt off 2pt]
-        ([xshift=17mm,yshift=-17mm]current page.north west) rectangle ([xshift=-17mm,yshift=17mm]current page.south east);
-
-      % Inner rule
-      \draw[line width=0.35pt]
-        ([xshift=19mm,yshift=-19mm]current page.north west) rectangle ([xshift=-19mm,yshift=19mm]current page.south east);
-    \end{tikzpicture}
-
-    \centering
-
-    \vspace{2.5cm}
-
-    {\Huge\selectfont BOZZE PER TESI} \\
-
-    \vspace{0.4cm}
-
-    {\large\itshape Anno accademico 2026-2027} \\
-
-    \vspace{1.5cm}
-
-    {\huge Jacobo del Río Molano} \\
-
-    \vfill
-    \vfill
-
-    {\scalebox{12}{$\aleph$}} \\
-
-    \vfill
-    \vfill
-  \end{titlepage}
-
-  % \section*{Introduzione}
-  % \addcontentsline{toc}{section}{Introduzione}
-
-  \section{Peter Ramus}
+  \onehalfspacing
+  \maketitle
+  \thispagestyle{empty}
+  \newpage
 
   \subfile{./Subsections/§ 1p1.tex} %
   \subfile{./Subsections/§ 1p2.tex} %
 
   \printbibliography
-  [ keyword={primary}, title={Primary Sources}, heading=bibintoc ]
-  \printbibliography
-  [ keyword={secondary}, title={Critical Bibliography}, heading=bibintoc
-  ]
+  % [ keyword={primary}, title={Primary Sources}, heading=bibintoc ]
+  % \printbibliography
+  % [ keyword={secondary}, title={Critical Bibliography}, heading=bibintoc
+  % ]
 
-  \clearpage
-  % Temporarily change the page style for the Index
-  % \newgeometry{bottom=3cm} % Set the desired bottom margin (e.g., 5cm)
-  % \phantomsection
-  % \addcontentsline{toc}{section}{Indice dei nomi}
-  % \printindex
-  % \clearpage
-  % \restoregeometry
-
-  \section*{Contents}
   \tableofcontents
-
-  \printbibliography
 \end{document}
-%%% Local Variables:
-%%% mode: latex
-%%% TeX-master: t
-%%% End:

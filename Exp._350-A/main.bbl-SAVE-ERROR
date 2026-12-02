@@ -19,42 +19,73 @@
 
 \refsection{0}
   \datalist[entry]{nyt/global//global/global}
-    \entry{Aristotle1993}{book}{}
-      \name{author}{1}{}{%
-        {{hash=798a01f212a8e620a6940400717a56d9}{%
-           family={Aristotle},
-           familyi={A\bibinitperiod}}}%
-      }
+    \entry{Abbagnano1971a}{inbook}{}
       \name{editor}{1}{}{%
-        {{hash=d2ef488cd398c77c967f437190dabbcd}{%
-           family={Barnes},
-           familyi={B\bibinitperiod},
-           given={Jonathan},
-           giveni={J\bibinitperiod}}}%
+        {{hash=243d6d396165127362076425ae49f406}{%
+           family={Abbagnano},
+           familyi={A\bibinitperiod},
+           given={Nicola},
+           giveni={N\bibinitperiod}}}%
       }
       \list{location}{1}{%
-        {Oxford}%
+        {Turin}%
       }
       \list{publisher}{1}{%
-        {Oxford University Press}%
+        {UTET}%
       }
-      \strng{namehash}{798a01f212a8e620a6940400717a56d9}
-      \strng{fullhash}{798a01f212a8e620a6940400717a56d9}
-      \strng{bibnamehash}{798a01f212a8e620a6940400717a56d9}
-      \strng{authorbibnamehash}{798a01f212a8e620a6940400717a56d9}
-      \strng{authornamehash}{798a01f212a8e620a6940400717a56d9}
-      \strng{authorfullhash}{798a01f212a8e620a6940400717a56d9}
-      \strng{editorbibnamehash}{d2ef488cd398c77c967f437190dabbcd}
-      \strng{editornamehash}{d2ef488cd398c77c967f437190dabbcd}
-      \strng{editorfullhash}{d2ef488cd398c77c967f437190dabbcd}
+      \strng{namehash}{243d6d396165127362076425ae49f406}
+      \strng{fullhash}{243d6d396165127362076425ae49f406}
+      \strng{bibnamehash}{243d6d396165127362076425ae49f406}
+      \strng{editorbibnamehash}{243d6d396165127362076425ae49f406}
+      \strng{editornamehash}{243d6d396165127362076425ae49f406}
+      \strng{editorfullhash}{243d6d396165127362076425ae49f406}
+      \field{extraname}{1}
       \field{sortinit}{A}
       \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
-      \field{labelnamesource}{author}
+      \field{labelnamesource}{editor}
       \field{labeltitlesource}{title}
-      \field{langid}{english}
-      \field{title}{Posterior Analytics}
-      \field{year}{1993}
-      \keyw{primary}
+      \field{booktitle}{Dizionario di filosofia}
+      \field{edition}{2}
+      \field{langid}{italian}
+      \field{title}{Categoria}
+      \field{year}{1971}
+      \field{pages}{115\bibrangedash 117}
+      \range{pages}{3}
+      \keyw{secondary}
+    \endentry
+    \entry{Abbagnano1971}{inbook}{}
+      \name{editor}{1}{}{%
+        {{hash=243d6d396165127362076425ae49f406}{%
+           family={Abbagnano},
+           familyi={A\bibinitperiod},
+           given={Nicola},
+           giveni={N\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Turin}%
+      }
+      \list{publisher}{1}{%
+        {UTET}%
+      }
+      \strng{namehash}{243d6d396165127362076425ae49f406}
+      \strng{fullhash}{243d6d396165127362076425ae49f406}
+      \strng{bibnamehash}{243d6d396165127362076425ae49f406}
+      \strng{editorbibnamehash}{243d6d396165127362076425ae49f406}
+      \strng{editornamehash}{243d6d396165127362076425ae49f406}
+      \strng{editorfullhash}{243d6d396165127362076425ae49f406}
+      \field{extraname}{2}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Dizionario di filosofia}
+      \field{edition}{2}
+      \field{langid}{italian}
+      \field{title}{Luoghi}
+      \field{year}{1971}
+      \field{pages}{550\bibrangedash 551}
+      \range{pages}{2}
+      \keyw{secondary}
     \endentry
     \entry{Boehner1952}{book}{}
       \name{author}{1}{}{%
@@ -83,6 +114,40 @@
       \field{langid}{english}
       \field{title}{Medieval Logic. An Outline of Its Development from 1250 to c. 1400}
       \field{year}{1952}
+      \keyw{secondary}
+    \endentry
+    \entry{Magione-Bozzi1993}{book}{}
+      \name{author}{2}{}{%
+        {{hash=0555438ddc0ee098bc59c5523a96838e}{%
+           family={Magione},
+           familyi={M\bibinitperiod},
+           given={Corrado},
+           giveni={C\bibinitperiod}}}%
+        {{hash=22cf0cb7c7c4938c69f1fee53ba2b7bb}{%
+           family={Bozzi},
+           familyi={B\bibinitperiod},
+           given={Silvio},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Milano}%
+      }
+      \list{publisher}{1}{%
+        {Garzanti}%
+      }
+      \strng{namehash}{6655295647a5312dd380c56b5eabd649}
+      \strng{fullhash}{6655295647a5312dd380c56b5eabd649}
+      \strng{bibnamehash}{6655295647a5312dd380c56b5eabd649}
+      \strng{authorbibnamehash}{6655295647a5312dd380c56b5eabd649}
+      \strng{authornamehash}{6655295647a5312dd380c56b5eabd649}
+      \strng{authorfullhash}{6655295647a5312dd380c56b5eabd649}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{italian}
+      \field{title}{Storia della logica}
+      \field{year}{1993}
       \keyw{secondary}
     \endentry
     \entry{OfSpain2014}{book}{}
@@ -153,6 +218,50 @@
       \field{title}{Ramus. Method, and the Decay of Dialogue}
       \field{year}{1958}
       \keyw{secondary}
+    \endentry
+    \entry{Skolem1922}{inbook}{}
+      \name{author}{1}{}{%
+        {{hash=499e648e07c749d75e6065c65d398bd4}{%
+           family={Skolem},
+           familyi={S\bibinitperiod},
+           given={Thorlaf},
+           giveni={T\bibinitperiod}}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=7947f7ac5be29906951da5b1eb414ad0}{%
+           family={Heijenoort},
+           familyi={H\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Harvard MA}%
+      }
+      \list{publisher}{1}{%
+        {Harvard University Press}%
+      }
+      \strng{namehash}{499e648e07c749d75e6065c65d398bd4}
+      \strng{fullhash}{499e648e07c749d75e6065c65d398bd4}
+      \strng{bibnamehash}{499e648e07c749d75e6065c65d398bd4}
+      \strng{authorbibnamehash}{499e648e07c749d75e6065c65d398bd4}
+      \strng{authornamehash}{499e648e07c749d75e6065c65d398bd4}
+      \strng{authorfullhash}{499e648e07c749d75e6065c65d398bd4}
+      \strng{editorbibnamehash}{7947f7ac5be29906951da5b1eb414ad0}
+      \strng{editornamehash}{7947f7ac5be29906951da5b1eb414ad0}
+      \strng{editorfullhash}{7947f7ac5be29906951da5b1eb414ad0}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{From Frege to Gödel: A Source Book in Mathematical Logic}
+      \field{langid}{english}
+      \field{title}{Some Remarks on Axiomatized Set Theory}
+      \field{year}{1967}
+      \field{pages}{290\bibrangedash 301}
+      \range{pages}{12}
+      \keyw{primary}
     \endentry
   \enddatalist
 \endrefsection

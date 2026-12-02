@@ -6,14 +6,11 @@
 \usepackage[main=english, latin, polutonikogreek, italian]{babel}
 \usepackage[or]{teubner} % This is for ancient Greek.
 \usepackage[T1]{fontenc}
-% \usepackage{libertine}
 \usepackage[raggedright]{titlesec}
 \usepackage{graphicx}
 \usepackage{fancyhdr}
 \usepackage{needspace}
 \usepackage[footnotesep=15pt, a5paper, margin=1.5cm]{geometry}
-% headheight=4cm, footnotesep=30pt,
-% a4paper,top=4cm,bottom=3cm,left=2.7cm,right=2.7cm
 \usepackage{setspace}
 \usepackage{enumitem}
 \usepackage{hhline}
@@ -25,18 +22,9 @@
 \usepackage{amsthm}
 \usepackage{mathtools}
 \usepackage{multicol}
-\usepackage{fitch}
-\usepackage{ebproof}
-\usepackage{forest}
-\usetikzlibrary{calc} % For coordinate calculations like midpoint.
-\usepackage{tikz}
-\usepackage{booktabs} % For \midrule macro.
-\usepackage{caption}
 \usepackage{kpfonts}
 \usepackage{imfellEnglish}
-\usepackage{pgfornament}
 \usepackage[italic]{mathastext}
-% \usepackage{eulervm}
 \usepackage{relsize}
 \usepackage[norule, flushmargin, abovefloats]{footmisc}
 \usepackage{setspace}
@@ -48,67 +36,93 @@
   backend=biber,
   style=philosophy-verbose,
   latinemph=true,
-  language=italian,
+  language=english,
   sorting=nyt,
   autopunct=false
 ]{biblatex}
-\usepackage[style=english, autopunct=false]{csquotes}
-\DefineBibliographyStrings{english}{loccit = {\textup{ibid\adddot}}, pages = {pp\adddot}, opcit = {\unskip\addcomma\addspace cit\adddot}, } %
+\usepackage[%
+  style=english, %
+  autopunct=false %
+]{csquotes}
+\DefineBibliographyStrings{english}{%
+loccit = {\textup{ibid\adddot}},%
+pages = {pp\adddot},%
+opcit = {\unskip\addcomma\addspace cit\adddot},%
+}%
 \addbibresource{bibliography.bib}
 \usepackage{subfiles} % Best loaded last in the preamble
 
 %This snippet allows to insert a blank page (without style) with the command «\blankpage».
 \def\blankpage{ \clearpage \thispagestyle{empty} \null \clearpage}
 
-%Headers and Footers Formatting
+% --- Headers and Footers Formatting ---
+
 \renewcommand{\headrulewidth}{0pt}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\renewcommand{\subsectionmark}[1]{\markright{#1}}
 
 \pagestyle{fancy}
-\fancyhead{} %  all header fields
-\fancyhead[LE, RO]{\thepage} \fancyhead[RE]{\scshape\MakeLowercase{\leftmark}}
-\fancyhead[LO]{\scshape\MakeLowercase{\rightmark}} \fancyfoot{} % clear all footer fields
+\fancyhf{} %  all header fields
+% \fancyhead[LE, RO]{\thepage} %
+\fancyhead[CE]{\scshape\MakeLowercase{\leftmark}} %
+\fancyhead[CO]{\scshape\MakeLowercase{From Formality to Forms}} %
+\fancyfoot[CE, CO]{---\thepage---} % clear all footer fields
+
+\fancypagestyle{section}{%
+\fancyhf{}%
+\fancyfoot[CE,CO]{---\thepage---} }
 
 \setlength{\headheight}{17.0pt}
 \addtolength{\topmargin}{-3.0pt}
 
-%Titles Formatting
+% --- Titles Formatting ---
 
-\renewcommand{\thesection}{\Roman{section}} % I
-\renewcommand{\thesubsection}{\arabic{subsection}.} % 1
-\renewcommand{\thesubsubsection}{(\alph{subsubsection})} % (a)
+% \renewcommand{\thesection}{}
+\renewcommand{\thesection}{\arabic{section}.} % 1
+\renewcommand{\thesubsection}{(\alph{subsection})} % (a)
 
-% --- Marks and Counters Fix ---
-\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
-\renewcommand{\subsectionmark}[1]{\markright{#1}}
+% \titleformat{\section}[display]{\normalfont\huge\centering}{}{0pt}{} \titlespacing*{\section}{0pt}{0pt}{0pt}
 
-\titleformat{\section}[display]{\normalfont\huge\centering}{}{0pt}{}
-\titlespacing*{\section}{0pt}{0pt}{0pt}
+% \newcommand{\clearemptydoublepage}{%
+% \clearpage
+% \ifodd\value{page}\else
+% \thispagestyle{empty}%
+% \hbox{}%
+% \newpage
+% \fi%
+% }
 
-\newcommand{\clearemptydoublepage}{%
-\clearpage
-\ifodd\value{page}\else
-\thispagestyle{empty}%
-\hbox{}%
-\newpage
-\fi%
-}
+% \let\oldsection
+% \section%
+% \renewcommand{\section}[1]{%
+% \clearemptydoublepage \oldsection{#1}%
+% \thispagestyle{empty}%
+% \clearpage%
+% }
 
-\let\oldsection
-\section%
-\renewcommand{\section}[1]{%
-\clearemptydoublepage \oldsection{#1}%
-\thispagestyle{empty}%
-\clearpage%
-}
+\titleformat{\section}%
+[block]%
+{\nohyphenation\large\scshape}%
+{\thesection}%
+{0.5em}%
+{\centering}%
 
-% --- Subsection: Italic with Arabic Number ---
+\titlespacing*{\section} {0pt}%
+{20pt}%
+{10pt}%
 
-\titleformat{\subsection}[block] {\nohyphenation\large\scshape} {\thesubsection} {0.5em}
-{\centering} \titlespacing*{\subsection}{0pt}{20pt}{10pt}%
+\titleformat{\subsection}%
+[block]%
+{\nohyphenation\normalsize}%
+{\thesubsubsection}%
+{0.5em}%
+{\itshape}%
+[]%
 
-% --- Subsubsection: Run-in with Lowercase Letter ---
-\titleformat{\subsubsection}[block] {\nohyphenation\normalsize}
-{\thesubsubsection}{0.5em}{\itshape}[] \titlespacing*{\subsubsection}{0pt}{10pt}{1em}
+\titlespacing*{\subsection}%
+{0pt}%
+{10pt}%
+{1em}%
 
 % --- Numbered Paragraphs ---
 
@@ -124,10 +138,7 @@
 \vspace{0.5ex}%
 }
 
-% Counters
-
-% \renewcommand{\sectionmark}[1]{\markboth{#1}{}}
-% \renewcommand{\subsectionmark}[1]{\markright{#1}}
+% --- Footnotes ---
 
 \renewcommand{\footnotelayout}{\hspace{0.3em}}
 %The following two commands must have the same values.
@@ -137,7 +148,13 @@
 % Small caps names in the citations
 \AtBeginDocument{ \renewcommand{\mkbibnamefamily}[1]{\textsc{#1}} \renewcommand{\mkbibnamegiven}[1]{\textsc{#1}} }
 
-% Headings for the theorem envoironment.
+% --- Quotes ---
+
+\renewcommand{\mkcitation}[1]{#1}
+\newenvironment*{smallquote}{\quote\smaller}{\endquote}
+\SetBlockEnvironment{smallquote} \AtBeginEnvironment{quote}{\smaller}
+
+% --- Theorems ---
 
 \newenvironment{namedaxiom}[1]{%
 \itshape{#1.}%
@@ -167,13 +184,12 @@
 
 \raggedbottom
 
-% Commands and Environments
+% --- Commands and Environments ---
 
 % Define wood-carved quantifiers as math operators
 \newcommand{\fall}{\rotatebox[origin=c]{180}{A}}
 \newcommand{\fexists}{\reflectbox{E}}
 
-% Command for Single Quotes
 \def\bsq#1{ \lq{#1}\rq}
 
 \NewEnviron{bsqenv}{%
@@ -193,7 +209,7 @@
 \unskip\footnote{\BODY}%
 }
 
-% Index of names setup
+% --- Index of Names
 
 %% Definition of macros
 %% Initpers is used, when the person is first mentioned.  It takes 4
