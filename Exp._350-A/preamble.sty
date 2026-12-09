@@ -40,6 +40,7 @@
 \usepackage{etoolbox}
 \usepackage{environ}
 \usepackage{lettrine}
+\usepackage{caption}
 \usepackage[
   backend=biber,
   style=philosophy-verbose,
@@ -189,6 +190,14 @@ opcit = {\unskip\addcomma\addspace cit\adddot},%
 \newcommand{\theoautorefname}{\textsc{Teor.}}
 \newcommand{\definitionautorefname}{\textsc{Def.}}
 \renewcommand{\tableofcontents}{\@starttoc{toc}}
+
+\DeclareCaptionLabelFormat{sc}{\textsc{#1~#2}} \captionsetup[table]{labelformat=sc}
+\captionsetup[figure]{labelformat=sc}
+
+\AtBeginDocument{%
+\renewcommand{\figureautorefname}{\textsc{Fig.}}%
+\renewcommand{\tableautorefname}{\textsc{Tab.}}%
+}
 
 \raggedbottom
 

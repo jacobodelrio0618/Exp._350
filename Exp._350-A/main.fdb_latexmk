@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber main"] 1796772948.83048 "main.bcf" "main.bbl" "main" 1796774372.42728 0
+["biber main"] 1796825988.90829 "main.bcf" "main.bbl" "main" 1796836500.1071 0
   "bibliography.bib" 1796772940.05931 3672 93a4ca8a7ab3e1edf0acd29db0d6d2b7 ""
-  "main.bcf" 1796774372.17715 112751 42a74a9aa8de13ab15d3337b1147848d "pdflatex"
+  "main.bcf" 1796836499.87782 112814 6a3f6ada6aad88dd39c6a75fff4f8229 "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1796774369.70911 "main.tex" "main.pdf" "main" 1796774372.42772 0
+["pdflatex"] 1796836497.34342 "main.tex" "main.pdf" "main" 1796836500.10753 0
   "/etc/texmf/web2c/texmf.cnf" 1756424295.63187 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/imfellenglish/imfe_6clpkg.enc" 1664653731 3066 ab8580c9c73bfcd28489c62fc0d37d55 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/imfellenglish/imfe_mwjp4u.enc" 1664653731 3062 0ef554174225e1c551615b24a93a14ff ""
@@ -109,6 +109,8 @@
   "/usr/share/texlive/texmf-dist/tex/latex/biblatex/cbx/verbose-trad2.cbx" 1566680006 8784 3b7fc2dcf20a7a07260c69478f6dcc60 ""
   "/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/english.lbx" 1643926307 39965 48ce9ce3350aba9457f1020b1deba5cf ""
   "/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/italian.lbx" 1643926307 23970 ed5157410d642b3afc78f71cf94dc856 ""
+  "/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty" 1696191071 56128 c2ccf1a29d78c33bc553880402e4fb9a ""
+  "/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty" 1696191071 72619 ee90b6612147680fd73c3b1406a74245 ""
   "/usr/share/texlive/texmf-dist/tex/latex/cbfonts-fd/lgrcmr.fd" 1501364450 2679 d425462515e71491c8b283467c8a268c ""
   "/usr/share/texlive/texmf-dist/tex/latex/changepage/changepage.sty" 1256071977 4523 a9044e2dc40e764dac60d2acda7ae919 ""
   "/usr/share/texlive/texmf-dist/tex/latex/csquotes/csquotes.cfg" 1429144587 7068 06f8d141725d114847527a66439066b6 ""
@@ -190,15 +192,15 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1756424331.16807 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1756424433 8212537 fe721713347907d4723434c7b594fbec ""
-  "Subsections/§ 1p1.tex" 1796484121.85327 27396 3f5007ec57cb22ec702a474c3e8d22c5 ""
-  "Subsections/§ 1p2.tex" 1796774369.42626 42833 3ce9ca3ac6742a87e94ad2ddd16c15e0 ""
-  "main.aux" 1796774372.16915 5442 2484c06bd3c2ea1c2ee0f7f9d392deba "pdflatex"
-  "main.bbl" 1796772949.85173 12331 943fd012af67e01b645f9dcb5f217167 "biber main"
-  "main.out" 1796774372.17215 841 928d48519eab57e235ad04bc5dd982fa "pdflatex"
-  "main.run.xml" 1796774372.1798 2559 0b10ffead09a9697d4712b2f57907cff "pdflatex"
-  "main.tex" 1796747271.87874 798 e73f6e1774c25f03e5a79180ab97d808 ""
-  "main.toc" 1796774372.1798 476 bf18a37bcb2477595e7478a17d7e4b9b "pdflatex"
-  "preamble.sty" 1796668594.6447 6875 e74d3a736c2ebe6b4f0a37767efcdd26 ""
+  "Subsections/§ 1p1.tex" 1796825386.30344 27242 776518d2295b21fc2b44c62de92f8409 ""
+  "Subsections/§ 1p2.tex" 1796836461.77324 41949 64ea7e7b9a8f00fe0611dd59f93998d4 ""
+  "main.aux" 1796836499.86882 5666 ca3745b0ab645408ad40d05932545963 "pdflatex"
+  "main.bbl" 1796825990.7424 12331 943fd012af67e01b645f9dcb5f217167 "biber main"
+  "main.out" 1796836499.87282 857 0b5611c9acf3710a10448acce0429c55 "pdflatex"
+  "main.run.xml" 1796836499.88024 2559 0b10ffead09a9697d4712b2f57907cff "pdflatex"
+  "main.tex" 1796836497.12305 796 b0c2cc1c1755c4d122ca06001d69de4f ""
+  "main.toc" 1796836499.88024 492 9fa7b96dbc7e791932d3123e0c7d2013 "pdflatex"
+  "preamble.sty" 1796832977.97549 7140 0fd31a6443127ca359e70612065bb3b2 ""
   (generated)
   "main.aux"
   "main.bcf"
