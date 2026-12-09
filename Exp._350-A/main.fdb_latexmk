@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber main"] 1795896065.75471 "main.bcf" "main.bbl" "main" 1796053172.38554 0
-  "bibliography.bib" 1793799890.002 3172 32ed7170cd43b949b07f152f356360f9 ""
-  "main.bcf" 1796053172.16229 112234 c875209fc613c02c38d04b80aa60efc6 "pdflatex"
+["biber main"] 1796772948.83048 "main.bcf" "main.bbl" "main" 1796774372.42728 0
+  "bibliography.bib" 1796772940.05931 3672 93a4ca8a7ab3e1edf0acd29db0d6d2b7 ""
+  "main.bcf" 1796774372.17715 112751 42a74a9aa8de13ab15d3337b1147848d "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1796053169.93612 "main.tex" "main.pdf" "main" 1796053172.38596 0
+["pdflatex"] 1796774369.70911 "main.tex" "main.pdf" "main" 1796774372.42772 0
   "/etc/texmf/web2c/texmf.cnf" 1756424295.63187 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/imfellenglish/imfe_6clpkg.enc" 1664653731 3066 ab8580c9c73bfcd28489c62fc0d37d55 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/imfellenglish/imfe_mwjp4u.enc" 1664653731 3062 0ef554174225e1c551615b24a93a14ff ""
@@ -190,15 +190,15 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1756424331.16807 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1756424433 8212537 fe721713347907d4723434c7b594fbec ""
-  "Subsections/§ 1p1.tex" 1796048559.35746 21625 6c5d969ad835e6e993247ff419c76837 ""
-  "Subsections/§ 1p2.tex" 1796053163.6953 25468 36145ef30d83628dcadda665497b307e ""
-  "main.aux" 1796053172.15429 3840 8f6c8971fc990c0c2a5515cf52642fb0 "pdflatex"
-  "main.bbl" 1795896066.86318 9537 08dc66b8a318e52597d08dd456ceb943 "biber main"
-  "main.out" 1796053172.15629 245 4872d7495be4385ed2c8f5c843fb2771 "pdflatex"
-  "main.run.xml" 1796053172.16378 2559 0b10ffead09a9697d4712b2f57907cff "pdflatex"
-  "main.tex" 1795965545.31408 653 c86ab2f81b70693748375c4c5cf24990 ""
-  "main.toc" 1796053172.16378 174 f564f97c183b8c8e8e7423b3fc8c8ad8 "pdflatex"
-  "preamble.sty" 1795965745.99507 6800 56c7b1fc5e97b5917acfb64a1231ee5a ""
+  "Subsections/§ 1p1.tex" 1796484121.85327 27396 3f5007ec57cb22ec702a474c3e8d22c5 ""
+  "Subsections/§ 1p2.tex" 1796774369.42626 42833 3ce9ca3ac6742a87e94ad2ddd16c15e0 ""
+  "main.aux" 1796774372.16915 5442 2484c06bd3c2ea1c2ee0f7f9d392deba "pdflatex"
+  "main.bbl" 1796772949.85173 12331 943fd012af67e01b645f9dcb5f217167 "biber main"
+  "main.out" 1796774372.17215 841 928d48519eab57e235ad04bc5dd982fa "pdflatex"
+  "main.run.xml" 1796774372.1798 2559 0b10ffead09a9697d4712b2f57907cff "pdflatex"
+  "main.tex" 1796747271.87874 798 e73f6e1774c25f03e5a79180ab97d808 ""
+  "main.toc" 1796774372.1798 476 bf18a37bcb2477595e7478a17d7e4b9b "pdflatex"
+  "preamble.sty" 1796668594.6447 6875 e74d3a736c2ebe6b4f0a37767efcdd26 ""
   (generated)
   "main.aux"
   "main.bcf"

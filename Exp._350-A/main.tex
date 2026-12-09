@@ -8,17 +8,24 @@
 \begin{document}
   \onehalfspacing
   \maketitle
-  \thispagestyle{empty}
-  \newpage
+  \thispagestyle{section}
+  % \newpage
 
   \subfile{./Subsections/§ 1p1.tex} %
   \subfile{./Subsections/§ 1p2.tex} %
 
+  \newpage
+  \thispagestyle{section}
   \printbibliography
-  % [ keyword={primary}, title={Primary Sources}, heading=bibintoc ]
-  % \printbibliography
-  % [ keyword={secondary}, title={Critical Bibliography}, heading=bibintoc
-  % ]
+  [ keyword={primary}, title={Primary Sources}, heading=bibintoc ]
+  \newpage
+  \thispagestyle{section}
+  \printbibliography
+  [ keyword={secondary}, title={Critical Bibliography}, heading=bibintoc
+  ]
 
+  \newpage
+  \thispagestyle{section}
+  \section*{Table of Contents}
   \tableofcontents
 \end{document}

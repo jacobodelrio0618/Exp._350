@@ -10,7 +10,15 @@
 \usepackage{graphicx}
 \usepackage{fancyhdr}
 \usepackage{needspace}
-\usepackage[footnotesep=15pt, a5paper, margin=1.5cm]{geometry}
+\usepackage[
+  footnotesep=10pt,
+  top=2cm,
+  bottom=2.7cm,
+  right=1.5cm,
+  left=1.5cm,
+  headheight=0cm,
+  footskip=1cm
+]{geometry}
 \usepackage{setspace}
 \usepackage{enumitem}
 \usepackage{hhline}
@@ -66,11 +74,11 @@ opcit = {\unskip\addcomma\addspace cit\adddot},%
 % \fancyhead[LE, RO]{\thepage} %
 \fancyhead[CE]{\scshape\MakeLowercase{\leftmark}} %
 \fancyhead[CO]{\scshape\MakeLowercase{From Formality to Forms}} %
-\fancyfoot[CE, CO]{---\thepage---} % clear all footer fields
+\fancyfoot[CE, CO]{---~\thepage~---} % clear all footer fields
 
 \fancypagestyle{section}{%
 \fancyhf{}%
-\fancyfoot[CE,CO]{---\thepage---} }
+\fancyfoot[CE,CO]{---~\thepage~---} }
 
 \setlength{\headheight}{17.0pt}
 \addtolength{\topmargin}{-3.0pt}
